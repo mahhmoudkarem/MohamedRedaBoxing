@@ -1,0 +1,66 @@
+@if (join.isOpen()) {
+  <div class="backdrop" (click)="close()" aria-hidden="true"></div>
+
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="join-title">
+    <div class="grab" aria-hidden="true"></div>
+    <button type="button" class="x" (click)="close()" aria-label="Close">
+      <fa-icon [icon]="faXmark" />
+    </button>
+
+    @if (join.plan(); as plan) {
+      <p class="kicker">{{ plan.program }} · {{ formatDuration(plan.months) }}</p>
+      <h2 id="join-title" class="title display">How would you like to join?</h2>
+      <p class="price">
+        {{ formatPrice(plan.price) }}
+        @if (plan.sessions) {
+          <span>· {{ plan.sessions }} sessions</span>
+        }
+      </p>
+    } @else {
+      <p class="kicker">Talk to the academy</p>
+      <h2 id="join-title" class="title display">Message us on WhatsApp</h2>
+    }
+
+    <p class="step">Choose your branch</p>
+    <ul class="branches" role="radiogroup" aria-label="Branch">
+      @for (b of branches; track b.id) {
+        <li>
+          <button
+            type="button"
+            class="branch"
+            role="radio"
+            [class.on]="selected()?.id === b.id"
+            [attr.aria-checked]="selected()?.id === b.id"
+            (click)="select(b)"
+          >
+            <span class="b-text">
+              <span class="b-name">{{ b.name }}</span>
+              <span class="b-area">{{ b.area }}</span>
+            </span>
+            <span class="tick"><fa-icon [icon]="faCheck" /></span>
+          </button>
+        </li>
+      }
+    </ul>
+
+    <div class="actions">
+      <a
+        class="btn btn-whatsapp btn-block"
+        [class.disabled]="!canSend()"
+        [attr.href]="canSend() ? waLink() : null"
+        [attr.aria-disabled]="!canSend()"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <fa-icon [icon]="faWhatsapp" />
+        {{ selected() ? 'Send on WhatsApp' : 'Select a branch first' }}
+      </a>
+      @if (selected(); as b) {
+        <a class="btn btn-outline btn-block" [href]="'tel:' + b.phone">
+          <fa-icon [icon]="faPhone" /> Call {{ b.name }}
+        </a>
+      }
+    </div>
+    <p class="note">No online payment needed. The branch will confirm your schedule.</p>
+  </section>
+}

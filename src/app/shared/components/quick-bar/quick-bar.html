@@ -1,0 +1,18 @@
+<nav class="qbar" aria-label="Quick actions">
+  <a routerLink="/memberships" routerLinkActive="on" class="q">
+    <fa-icon [icon]="faTags" />
+    <span>Plans</span>
+  </a>
+  <a routerLink="/private-training" routerLinkActive="on" class="q">
+    <fa-icon [icon]="faUser" />
+    <span>Private</span>
+  </a>
+  <a routerLink="/branches" routerLinkActive="on" class="q">
+    <fa-icon [icon]="faLocationDot" />
+    <span>Branches</span>
+  </a>
+  <button type="button" class="q wa" (click)="join.open()">
+    <fa-icon [icon]="faWhatsapp" />
+    <span>WhatsApp</span>
+  </button>
+</nav>

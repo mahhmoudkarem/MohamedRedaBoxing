@@ -1,0 +1,86 @@
+:host {
+  display: block;
+  height: 100%;
+}
+.bc {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #e7e7e4;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.bc:hover {
+  border-color: #d0d0cc;
+  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.35);
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.n {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--color-red);
+}
+.area {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #666;
+  background: #f1f1ef;
+  border-radius: 6px;
+  padding: 4px 9px;
+}
+.name {
+  margin-top: 12px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.ln {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+  text-decoration: none;
+}
+.ln fa-icon {
+  flex: none;
+  width: 14px;
+  margin-top: 2px;
+  color: #111;
+}
+.phone {
+  font-weight: 600;
+  color: #111;
+}
+.acts {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+.acts .btn {
+  padding: 0 12px;
+}
+.wa {
+  width: 44px;
+  font-size: 18px;
+  color: #1fa855;
+}

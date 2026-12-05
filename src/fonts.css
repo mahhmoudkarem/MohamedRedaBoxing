@@ -1,0 +1,12 @@
+/*
+ * Self-hosted fonts (بدل Google Fonts): أسرع وبدون طلبات خارجية.
+ * Bebas Neue = العناوين · Oswald = الأزرار والـ labels · Inter = النصوص والأسعار
+ */
+@import '@fontsource/bebas-neue/latin-400.css';
+@import '@fontsource/oswald/latin-500.css';
+@import '@fontsource/oswald/latin-600.css';
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+@import '@fontsource/inter/latin-600.css';
+@import '@fontsource/inter/latin-700.css';
+@import '@fontsource/inter/latin-800.css';

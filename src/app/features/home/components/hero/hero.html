@@ -1,0 +1,31 @@
+<section class="hero">
+  <picture>
+    <source media="(min-width: 768px)" srcset="/images/photos/hero-desktop.webp" />
+    <img
+      class="bg"
+      src="/images/photos/hero-mobile.webp"
+      alt="Young boxer in red gloves and headgear training at Mohamed Reda Boxing Academy"
+      width="480"
+      height="652"
+      fetchpriority="high"
+    />
+  </picture>
+
+  <div class="container-x inner">
+    <p class="kick">Olympic-champion-led academy</p>
+    <h1 class="display h1">
+      Building<br />Champions<br /><em>Since 2004</em>
+    </h1>
+    <p class="lead">
+      {{ site.motto }}. Boxing memberships for adults, women and kids, plus private 1-on-1
+      coaching, across 9 branches.
+    </p>
+    <div class="cta">
+      <a routerLink="/memberships" class="btn btn-red">
+        Explore Memberships <fa-icon [icon]="faArrowRight" />
+      </a>
+      <a routerLink="/private-training" class="btn btn-outline-light">Private Training</a>
+      <a routerLink="/branches" class="btn ghost"><fa-icon [icon]="faLocationDot" /> Find a Branch</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+.nf {
+  background: var(--color-ink);
+  color: #fff;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  padding-block: 80px;
+}
+.code {
+  font-size: 120px;
+  color: var(--color-red-bright);
+}
+.t {
+  font-size: clamp(48px, 8vw, 80px);
+}
+.l {
+  margin-top: 12px;
+  color: #aaa;
+}
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}

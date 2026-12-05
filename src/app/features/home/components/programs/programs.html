@@ -1,0 +1,31 @@
+<section class="section gray">
+  <div class="container-x">
+    <div class="head">
+      <p class="eyebrow">Programs</p>
+      <h2 class="section-title">Choose how you train</h2>
+      <p class="section-lead">
+        Four ways to join the academy. Every program is coached by the same team that builds
+        national champions.
+      </p>
+    </div>
+
+    <div class="cards-4">
+      @for (p of programs; track p.title; let i = $index) {
+        <a [routerLink]="p.link" class="pc" [class.dark]="p.dark" appReveal [revealDelay]="i * 80">
+          <div class="img">
+            <img [src]="p.image" [alt]="p.title" loading="lazy" />
+            <span class="aud">{{ p.audience }}</span>
+          </div>
+          <div class="body">
+            <h3 class="display t">{{ p.title }}</h3>
+            <p class="tl">{{ p.tagline }}</p>
+            <div class="foot">
+              <span class="from">From <b>{{ formatPrice(p.from) }}</b> / month</span>
+              <span class="go"><fa-icon [icon]="faArrowRight" /></span>
+            </div>
+          </div>
+        </a>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+:host {
+  display: block;
+}
+main {
+  display: block;
+  /* ارتفاع الناف بار الثابت */
+  padding-top: 72px;
+  min-height: 100vh;
+}
+@media (min-width: 1024px) {
+  main {
+    padding-top: 80px;
+  }
+}

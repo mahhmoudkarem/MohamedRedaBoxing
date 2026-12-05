@@ -1,0 +1,10 @@
+<section class="stats" aria-label="Academy in numbers">
+  <div class="container-x grid">
+    @for (s of stats; track s.label) {
+      <div class="stat">
+        <b class="display">{{ s.value }}</b>
+        <span>{{ s.label }}</span>
+      </div>
+    }
+  </div>
+</section>

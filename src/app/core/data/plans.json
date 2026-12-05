@@ -1,0 +1,93 @@
+{
+  "_readme": "Sample prices based on the Egyptian market (Dec 2026) — replace with the academy's final prices. price = total for the whole duration in EGP. featured = highlighted card. Edit benefits per category in 'includes'.",
+  "currency": "EGP",
+  "categories": [
+    {
+      "slug": "academy",
+      "name": "Academy",
+      "title": "Academy Membership",
+      "audience": "Ages 15+",
+      "tagline": "Group boxing classes for teens and adults.",
+      "description": "Train with the academy's coaches in group classes built on real boxing fundamentals: technique, footwork, conditioning and controlled sparring.",
+      "image": "/images/photos/program-academy.webp",
+      "sessionsPerWeek": 3,
+      "includes": [
+        "Group classes with certified coaches",
+        "Technique, footwork & conditioning",
+        "Controlled sparring drills",
+        "Train at your registered branch"
+      ],
+      "plans": [
+        { "id": "academy-1m", "months": 1, "price": 1800 },
+        { "id": "academy-2m", "months": 2, "price": 3400 },
+        { "id": "academy-3m", "months": 3, "price": 4800, "featured": true },
+        { "id": "academy-6m", "months": 6, "price": 9000 }
+      ]
+    },
+    {
+      "slug": "women",
+      "name": "Women",
+      "title": "Women's Membership",
+      "audience": "Women & girls 15+",
+      "tagline": "Boxing classes designed for women.",
+      "description": "Build strength, cardio and confidence with boxing classes for women, coached step by step from the very first session.",
+      "image": "/images/photos/program-women.webp",
+      "sessionsPerWeek": 3,
+      "includes": [
+        "Women's group classes",
+        "Boxing technique & cardio conditioning",
+        "Confidence & self-defence skills",
+        "Train at your registered branch"
+      ],
+      "plans": [
+        { "id": "women-1m", "months": 1, "price": 1700 },
+        { "id": "women-2m", "months": 2, "price": 3200 },
+        { "id": "women-3m", "months": 3, "price": 4500, "featured": true },
+        { "id": "women-6m", "months": 6, "price": 8400 }
+      ]
+    },
+    {
+      "slug": "kids",
+      "name": "Kids",
+      "title": "Kids Membership",
+      "audience": "Ages 6–14",
+      "tagline": "Discipline, confidence and fun for ages 6 to 14.",
+      "description": "Kids learn boxing fundamentals, coordination and discipline in safe, coach-supervised classes grouped by age and level. Talented athletes can move on to the competition team.",
+      "image": "/images/photos/program-kids.webp",
+      "sessionsPerWeek": 3,
+      "includes": [
+        "Classes grouped by age & level",
+        "Fundamentals, coordination & discipline",
+        "Safe, coach-supervised training",
+        "Path to the competition team"
+      ],
+      "plans": [
+        { "id": "kids-1m", "months": 1, "price": 1500 },
+        { "id": "kids-2m", "months": 2, "price": 2800 },
+        { "id": "kids-3m", "months": 3, "price": 4000, "featured": true },
+        { "id": "kids-6m", "months": 6, "price": 7500 }
+      ]
+    }
+  ],
+  "private": {
+    "slug": "private-training",
+    "name": "Private",
+    "title": "Private Training",
+    "audience": "All ages · 1-on-1",
+    "tagline": "One coach. One athlete. Your goals.",
+    "description": "Personal 1-on-1 sessions with an academy coach, planned around your level, your goals and your schedule. Ideal for beginners who want a faster start and athletes preparing for competition.",
+    "image": "/images/photos/program-private.webp",
+    "includes": [
+      "1-on-1 sessions with an academy coach",
+      "Personal plan built around your goals",
+      "Flexible session timing",
+      "Faster technique progress"
+    ],
+    "packages": [
+      { "id": "private-1m", "months": 1, "sessions": 8, "price": 6400 },
+      { "id": "private-2m", "months": 2, "sessions": 16, "price": 12000 },
+      { "id": "private-3m", "months": 3, "sessions": 24, "price": 17000, "featured": true },
+      { "id": "private-6m", "months": 6, "sessions": 48, "price": 32000 }
+    ]
+  }
+}

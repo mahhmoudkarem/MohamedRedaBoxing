@@ -1,0 +1,27 @@
+<article class="bc">
+  <div class="top">
+    <span class="n">{{ number() }}</span>
+    <span class="area">{{ branch().area }}</span>
+  </div>
+  <h3 class="name">{{ branch().name }}</h3>
+  <p class="ln"><fa-icon [icon]="faLocationDot" />{{ branch().address }}</p>
+  <a class="ln phone" [href]="'tel:' + branch().phone"><fa-icon [icon]="faPhone" />{{ phone() }}</a>
+
+  <div class="acts">
+    <a class="btn btn-red btn-sm" [href]="mapsUrl()" target="_blank" rel="noopener noreferrer">
+      <fa-icon [icon]="faDirections" /> Directions
+    </a>
+    <a class="btn btn-outline btn-sm" [href]="'tel:' + branch().phone">
+      <fa-icon [icon]="faPhone" /> Call
+    </a>
+    <a
+      class="btn btn-outline btn-sm wa"
+      [href]="waUrl()"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="'WhatsApp ' + branch().name"
+    >
+      <fa-icon [icon]="faWhatsapp" />
+    </a>
+  </div>
+</article>

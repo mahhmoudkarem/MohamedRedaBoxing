@@ -1,0 +1,77 @@
+{
+  "_readme": "Branches from the academy's 'We're Closer Than You Think' post. phone = local Egyptian number (also used for WhatsApp). mapsUrl: paste the Google Maps share link of each branch when available — if empty, the site opens a Google Maps search for the address.",
+  "branches": [
+    {
+      "id": "police-sports-union",
+      "name": "Police Sports Union",
+      "area": "Nasr City",
+      "address": "Police Sports Union, Salah Salem, next to Police Mosque",
+      "phone": "01034461877",
+      "mapsUrl": ""
+    },
+    {
+      "id": "madinaty-south-park",
+      "name": "Madinaty – South Park",
+      "area": "Madinaty",
+      "address": "Madinaty Integrated Language School (MILS), Gate 6, behind South Park Mall",
+      "phone": "01002929615",
+      "mapsUrl": ""
+    },
+    {
+      "id": "madinaty-club",
+      "name": "Madinaty Club",
+      "area": "Madinaty",
+      "address": "Madinaty Club, Gate 5",
+      "phone": "01050100911",
+      "mapsUrl": ""
+    },
+    {
+      "id": "madinaty-british-school",
+      "name": "Madinaty British School",
+      "area": "Madinaty",
+      "address": "The British School, Madinaty, next to Banks Complex – Gate 2",
+      "phone": "01098788771",
+      "mapsUrl": ""
+    },
+    {
+      "id": "al-rehab",
+      "name": "Al Rehab",
+      "area": "Rehab",
+      "address": "Al Rehab Club, Gate 3",
+      "phone": "01000822810",
+      "mapsUrl": ""
+    },
+    {
+      "id": "al-rehab-2",
+      "name": "Al Rehab 2",
+      "area": "Rehab",
+      "address": "GEMS International School, Gate 2, Al Rehab 2",
+      "phone": "01080847888",
+      "mapsUrl": ""
+    },
+    {
+      "id": "el-shorouk",
+      "name": "El Shorouk",
+      "area": "Shorouk",
+      "address": "May Fair Compound, Social Club, El Shorouk 1",
+      "phone": "01000316550",
+      "mapsUrl": ""
+    },
+    {
+      "id": "mokattam",
+      "name": "Mokattam",
+      "area": "Mokattam",
+      "address": "Al Rakhawy St., off Street 9, next to QNB Bank & Egypt Post",
+      "phone": "01061010088",
+      "mapsUrl": ""
+    },
+    {
+      "id": "sheraton",
+      "name": "Sheraton",
+      "area": "Heliopolis",
+      "address": "The District Mall, El Nasr Road, next to Wadi Degla Club – Sheraton",
+      "phone": "01000822830",
+      "mapsUrl": ""
+    }
+  ]
+}

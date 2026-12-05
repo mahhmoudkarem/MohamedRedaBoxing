@@ -1,0 +1,51 @@
+<app-page-hero
+  [eyebrow]="'Private Training · ' + program.audience"
+  title="1-on-1 Coaching"
+  [lead]="program.description"
+  [image]="program.image"
+  imagePosition="center 20%"
+/>
+<app-program-tabs />
+
+<section class="section dark">
+  <div class="container-x">
+    <ul class="inc" appReveal>
+      @for (item of program.includes; track item) {
+        <li><fa-icon [icon]="faCheck" />{{ item }}</li>
+      }
+    </ul>
+
+    <h2 class="section-title choose">Choose your package</h2>
+
+    <div class="cards-4">
+      @for (p of program.packages; track p.id; let i = $index) {
+        <div appReveal [revealDelay]="i * 70">
+          <app-plan-card
+            [program]="program.title"
+            label="Private package"
+            [months]="p.months"
+            [price]="p.price"
+            [monthlyPrice]="monthlyPrice"
+            [sessions]="p.sessions"
+            [featured]="!!p.featured"
+            variant="dark"
+          />
+        </div>
+      }
+    </div>
+
+    <div class="steps">
+      @for (s of steps; track s.n) {
+        <div class="step" appReveal>
+          <span class="n display">{{ s.n }}</span>
+          <div>
+            <h3>{{ s.t }}</h3>
+            <p>{{ s.d }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<app-cta-section title="Train one-on-one with a champion's coach" />

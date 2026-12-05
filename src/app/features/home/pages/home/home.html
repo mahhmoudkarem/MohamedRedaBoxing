@@ -1,0 +1,32 @@
+<app-hero />
+<app-stats-strip />
+<app-programs />
+<app-champions />
+
+<!-- Branches teaser -->
+<section class="section">
+  <div class="container-x br">
+    <div appReveal>
+      <p class="eyebrow">Branches</p>
+      <h2 class="section-title">We're closer than you think</h2>
+      <p class="section-lead">
+        {{ branches.length }} branches across Cairo. Pick the nearest one, get directions or call
+        the branch directly.
+      </p>
+      <a routerLink="/branches" class="btn btn-ink go">
+        All branches <fa-icon [icon]="faArrowRight" />
+      </a>
+    </div>
+    <ul class="chips" appReveal [revealDelay]="120">
+      @for (b of branches; track b.id) {
+        <li>
+          <a routerLink="/branches" [fragment]="b.id" class="chip">
+            <fa-icon [icon]="faLocationDot" />{{ b.name }}
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<app-cta-section />

@@ -1,0 +1,71 @@
+<header class="nav-shell" [class.scrolled]="scrolled() || menuOpen()">
+  <div class="container-x nav-row">
+    <a routerLink="/" class="brand" (click)="closeMenu()" [attr.aria-label]="site.name">
+      <img
+        src="/images/logo/logo-dark-sm.webp"
+        alt="Mohamed Reda Boxing Academy logo"
+        width="240"
+        height="220"
+        class="brand-logo"
+        fetchpriority="high"
+      />
+    </a>
+
+    <nav class="links" aria-label="Main navigation">
+      @for (link of links; track link.path) {
+        <a
+          [routerLink]="link.path"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: link.exact }"
+          class="nav-link"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+
+    <div class="actions">
+      <button type="button" class="btn btn-red btn-sm join-btn" (click)="joinNow()">
+        Join Now
+      </button>
+      <button
+        type="button"
+        class="burger"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="mobile-menu"
+        [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'"
+      >
+        <fa-icon [icon]="menuOpen() ? faXmark : faBars" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobile-menu" class="m-menu" [class.open]="menuOpen()" [attr.aria-hidden]="!menuOpen()">
+  <nav class="m-links" aria-label="Mobile navigation">
+    @for (link of links; track link.path; let i = $index) {
+      <a
+        [routerLink]="link.path"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: link.exact }"
+        class="m-link"
+        [style.transition-delay.ms]="menuOpen() ? 60 + i * 40 : 0"
+        [attr.tabindex]="menuOpen() ? 0 : -1"
+        (click)="closeMenu()"
+      >
+        <span class="m-num">0{{ i + 1 }}</span>
+        <span>{{ link.label }}</span>
+        <fa-icon [icon]="faArrowRight" class="m-arrow" />
+      </a>
+    }
+  </nav>
+  <div class="m-foot">
+    <button type="button" class="btn btn-red btn-block" (click)="joinNow()">
+      Join on WhatsApp
+    </button>
+    <app-social-links tone="light" />
+    <p class="m-tag">{{ site.tagline }}</p>
+  </div>
+</div>
