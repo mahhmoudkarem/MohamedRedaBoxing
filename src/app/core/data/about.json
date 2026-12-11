@@ -1,0 +1,188 @@
+{
+  "_readme": "محتوى صفحة About (QR: About the Academy). كل نص فيه en و ar. النص العربي من العميل والإنجليزي ترجمته.",
+  "hero": {
+    "eyebrow": "About the Academy",
+    "subtitle": { "en": "About Boxing Academy", "ar": "عن بوكسنج أكاديمي" },
+    "title": { "en": "We Build Champions… and We Build People", "ar": "نصنع الأبطال… ونبني الإنسان" },
+    "founder": {
+      "en": "Led by Olympic champion Dr. Mohamed Reda Ali",
+      "ar": "بقيادة البطل الأولمبي الدكتور محمد رضا علي"
+    },
+    "badge": "Olympic Silver Medalist · Athens 2004",
+    "image": "/images/photos/founder-medal.webp",
+    "imageAlt": {
+      "en": "Olympic champion Mohamed Reda Ali with his silver medal at the Athens 2004 Olympics",
+      "ar": "البطل الأولمبي محمد رضا علي بالميدالية الفضية في أولمبياد أثينا 2004"
+    }
+  },
+  "intro": {
+    "eyebrow": "Who We Are",
+    "title": { "en": "More than two decades of building champions", "ar": "أكثر من عقدين في صناعة الأبطال" },
+    "paragraphs": [
+      {
+        "en": "Since its founding in 2004, Boxing Academy has been driven by the vision of Olympic champion Dr. Mohamed Reda Ali, whose experience in boxing spans more than 35 years, to pass on the expertise of world and Olympic championships to new generations.",
+        "ar": "منذ تأسيسها عام 2004، انطلقت Boxing Academy برؤية البطل الأولمبي الدكتور محمد رضا علي، صاحب الخبرة الممتدة لأكثر من 35 عامًا في عالم الملاكمة، لنقل خبرات البطولات العالمية والأولمبية إلى الأجيال الجديدة."
+      },
+      {
+        "en": "We believe there is a champion inside every person, and our role is to help them discover their abilities, develop their skills and build their character, so they become more self-confident and better able to face life's challenges.",
+        "ar": "نؤمن بأن لكل إنسان بطلًا بداخله، وأن دورنا هو مساعدته على اكتشاف قدراته، وتطوير مهاراته، وبناء شخصيته، ليصبح أكثر ثقة بنفسه، وأكثر قدرة على مواجهة تحديات الحياة."
+      },
+      {
+        "en": "Over more than two decades, we have welcomed more than 100,000 trainees of all ages and built a complete sports system that spans 9 branches and more than 100 coaches, all united by one goal: making a real difference in every trainee's life.",
+        "ar": "على مدار أكثر من عقدين، استقبلنا أكثر من 100 ألف متدرب من مختلف الأعمار، ونجحنا في بناء منظومة رياضية متكاملة تمتد عبر 9 فروع، وتضم أكثر من 100 مدرب، يجمعهم هدف واحد، وهو صناعة فارق حقيقي في حياة كل متدرب."
+      }
+    ]
+  },
+  "statsTitle": { "en": "Our legacy in numbers", "ar": "مسيرتنا بالأرقام" },
+  "stats": [
+    { "value": 2004, "suffix": "", "icon": "calendar", "label": { "en": "Established", "ar": "سنة التأسيس" }, "plain": true },
+    { "value": 35, "suffix": "+", "icon": "hourglass", "label": { "en": "Years of Founder’s Experience", "ar": "عامًا من الخبرة للمؤسس" } },
+    { "value": 9, "suffix": "", "icon": "location", "label": { "en": "Branches", "ar": "فروع حاليًا" } },
+    { "value": 100, "suffix": "+", "icon": "coach", "label": { "en": "Coaches", "ar": "مدرب" } },
+    { "value": 100000, "suffix": "+", "icon": "people", "label": { "en": "People Trained Since 2004", "ar": "متدرب منذ التأسيس" } },
+    { "value": 500, "suffix": "+", "icon": "medal", "label": { "en": "National & Cairo Championship Medals", "ar": "ميدالية في بطولات الجمهورية والقاهرة" } }
+  ],
+  "video": {
+    "eyebrow": "Watch Our Story",
+    "title": { "en": "Step inside the academy", "ar": "شوف الأكاديمية من جوه" },
+    "poster": "/images/photos/olympic-punch-2.webp",
+    "play": { "en": "Play video", "ar": "شغّل الفيديو" }
+  },
+  "founder": {
+    "eyebrow": "Our Founder",
+    "title": { "en": "Olympic Champion Dr. Mohamed Reda Ali", "ar": "البطل الأولمبي الدكتور محمد رضا علي" },
+    "text": {
+      "en": "Olympic silver medalist in boxing at the Athens 2004 Games, with more than 35 years in the sport. His Olympic experience is the foundation of every training session at the academy.",
+      "ar": "صاحب الميدالية الفضية في الملاكمة بدورة الألعاب الأولمبية أثينا 2004، وخبرة تمتد لأكثر من 35 عامًا في عالم الملاكمة. خبرته الأولمبية هي الأساس اللي بيتبني عليه كل تدريب في الأكاديمية."
+    },
+    "photos": [
+      { "src": "/images/photos/founder-victory.webp", "alt": { "en": "Mohamed Reda Ali celebrating a win at Athens 2004", "ar": "محمد رضا علي يحتفل بالفوز في أولمبياد أثينا 2004" } },
+      { "src": "/images/photos/olympic-punch-3.webp", "alt": { "en": "Mohamed Reda Ali in a bout at the Athens 2004 Olympics", "ar": "محمد رضا علي في نزال بأولمبياد أثينا 2004" } },
+      { "src": "/images/photos/olympic-celebration.webp", "alt": { "en": "Mohamed Reda Ali carried in celebration at Athens 2004", "ar": "احتفال محمد رضا علي بعد الفوز في أثينا 2004" } },
+      { "src": "/images/photos/founder-egypt-back.webp", "alt": { "en": "Mohamed Reda Ali in Egypt's national team vest in the Athens ring", "ar": "محمد رضا علي بقميص منتخب مصر في حلبة أثينا" } },
+      { "src": "/images/photos/olympic-punch-1.webp", "alt": { "en": "Mohamed Reda Ali landing a punch at Athens 2004", "ar": "محمد رضا علي في نزال بأولمبياد أثينا 2004" } },
+      { "src": "/images/photos/olympic-medal-certificate.webp", "alt": { "en": "Olympic medal certificate – Athens 2004", "ar": "شهادة الميدالية الأولمبية – أثينا 2004" } }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Our Vision",
+    "title": { "en": "Our Vision", "ar": "رؤيتنا" },
+    "text": {
+      "en": "To be one of the leading sports institutions in Egypt and the Arab world in teaching boxing, kickboxing and self-defense, raising generations with physical strength, psychological balance, self-confidence and the ability to achieve their dreams.",
+      "ar": "أن نكون من المؤسسات الرياضية الرائدة في مصر والوطن العربي في تعليم الملاكمة والكيك بوكسينج وفنون الدفاع عن النفس، وصناعة أجيال تتمتع بالقوة البدنية، والتوازن النفسي، والثقة بالنفس، والقدرة على تحقيق أحلامها."
+    }
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "title": { "en": "Our Mission", "ar": "رسالتنا" },
+    "text": {
+      "en": "To deliver a complete training experience that combines Olympic expertise with modern training methods, in a safe and motivating environment that respects each trainee's individual needs, age stage and personal goals.",
+      "ar": "تقديم تجربة تدريبية متكاملة تجمع بين الخبرة الأولمبية والأساليب التدريبية الحديثة، داخل بيئة آمنة ومحفزة تراعي الفروق الفردية والمراحل العمرية والأهداف الشخصية لكل متدرب."
+    }
+  },
+  "coaches": {
+    "eyebrow": "Our Coaches",
+    "title": { "en": "Our coaching team", "ar": "فريقنا التدريبي" },
+    "paragraphs": [
+      {
+        "en": "More than 100 coaches are the real strength behind our training system, working with one shared vision to develop every trainee's physical, technical and behavioral performance.",
+        "ar": "أكثر من 100 مدرب يمثلون القوة الحقيقية وراء منظومتنا التدريبية، يعملون وفق رؤية موحدة تهدف إلى تطوير الأداء البدني والمهاري والسلوكي لكل متدرب."
+      },
+      {
+        "en": "We make sure every coach is a role model, a mentor and a motivator, able to spot talent, understand each trainee's needs and help them keep improving.",
+        "ar": "نحرص على أن يكون المدرب قدوة ومربيًا ومحفزًا، يمتلك القدرة على اكتشاف المواهب، وفهم احتياجات المتدربين، ومساعدتهم على التطور المستمر."
+      }
+    ],
+    "photos": [
+      { "src": "/images/photos/coaches-1.webp", "alt": { "en": "Academy coaches with a national champion", "ar": "مدربي الأكاديمية مع بطل الجمهورية" } },
+      { "src": "/images/photos/coaches-3.webp", "alt": { "en": "Academy coaches with national champions", "ar": "مدربي الأكاديمية مع أبطال الجمهورية" } },
+      { "src": "/images/photos/championship-4.webp", "alt": { "en": "Academy coaches with an athlete at the National Championship", "ar": "مدربي الأكاديمية مع لاعب في بطولة الجمهورية" } },
+      { "src": "/images/photos/coaches-2.webp", "alt": { "en": "The academy's coaching team at the National Championship", "ar": "فريق مدربي الأكاديمية في بطولة الجمهورية" } }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Our Achievements",
+    "title": { "en": "Our achievements", "ar": "إنجازاتنا" },
+    "paragraphs": [
+      {
+        "en": "More than 500 medals won by our athletes in the Egyptian National and Cairo championships, reflecting years of hard work, discipline and determination.",
+        "ar": "أكثر من 500 ميدالية حققها لاعبونا في بطولات الجمهورية والقاهرة، تعكس سنوات من العمل والانضباط والإصرار."
+      },
+      {
+        "en": "We are just as proud of every child who overcame their fear, every young man who discovered his abilities, every girl who grew more confident, and everyone who changed their life through sport.",
+        "ar": "ونعتز بالقدر نفسه بكل طفل تغلب على خوفه، وكل شاب اكتشف قدراته، وكل فتاة أصبحت أكثر ثقة بنفسها، وكل شخص استطاع أن يغير حياته من خلال الرياضة."
+      }
+    ],
+    "photos": [
+      { "src": "/images/photos/championship-1.webp", "alt": { "en": "Academy champions at the National Championship", "ar": "أبطال الأكاديمية في بطولة الجمهورية" } },
+      { "src": "/images/photos/championship-2.webp", "alt": { "en": "Academy athletes with their gold medals", "ar": "أبطال الأكاديمية بالميداليات الذهبية" } },
+      { "src": "/images/photos/story-malek-diaa.webp", "alt": { "en": "Malek Diaa – gold medal, National Championship – Al Rehab branch", "ar": "مالك ضياء – ذهبية بطولة الجمهورية – فرع الرحاب" } },
+      { "src": "/images/photos/story-ahmed-farid.webp", "alt": { "en": "Ahmed Farid – gold medal, National Championship – Al Rehab branch", "ar": "أحمد فريد – ذهبية بطولة الجمهورية – فرع الرحاب" } },
+      { "src": "/images/photos/championship-3.webp", "alt": { "en": "Academy athletes at the National Championship", "ar": "لاعبو الأكاديمية في بطولة الجمهورية" } },
+      { "src": "/images/photos/story-starting.webp", "alt": { "en": "A Champion's Story – Starting is the hardest part", "ar": "قصة بطل – البداية هي أصعب جزء" } }
+    ],
+    "twentyYears": {
+      "src": "/images/photos/twenty-years.webp",
+      "alt": { "en": "20 years of building champions – photos from the academy's history", "ar": "20 عامًا من صناعة الأبطال – صور من تاريخ الأكاديمية" },
+      "caption": { "en": "Years of building champions", "ar": "عامًا من صناعة الأبطال" }
+    }
+  },
+  "trainees": {
+    "eyebrow": "Our Family",
+    "title": { "en": "Our young champions & academy family", "ar": "أبطالنا الصغار وعائلة الأكاديمية" },
+    "photos": [
+      { "src": "/images/photos/team.webp", "alt": { "en": "The academy's young champions around the ring", "ar": "فريق أبطال الأكاديمية حول الحلبة" }, "wide": true },
+      { "src": "/images/photos/story-family.webp", "alt": { "en": "When I train I feel like I'm with my family", "ar": "لما بتمرن بحس إني مع عيلتي" } },
+      { "src": "/images/photos/training-focus.webp", "alt": { "en": "A young athlete training at the academy", "ar": "لاعب يتدرب في الأكاديمية" } }
+    ]
+  },
+  "promise": {
+    "eyebrow": "Our Promise to Parents",
+    "title": { "en": "Our promise to parents", "ar": "وعدنا لأولياء الأمور" },
+    "paragraphs": [
+      {
+        "en": "We know your children are the most precious thing you have, and we understand the responsibility you trust us with when you choose our academy.",
+        "ar": "نعلم أن أغلى ما تملكون هو أبناؤكم، وندرك حجم المسؤولية التي تمنحونها لنا عندما تختارون أكاديميتنا."
+      },
+      {
+        "en": "That's why we make sure your children come home from every session having gained something new that shows in their lives, inside the academy and beyond.",
+        "ar": "لذلك نحرص على أن يعود أبناؤكم من كل تدريب وقد اكتسبوا شيئًا جديدًا ينعكس على حياتهم داخل الأكاديمية وخارجها."
+      }
+    ],
+    "items": [
+      { "icon": "shield", "text": { "en": "Self-confidence and courage", "ar": "الثقة بالنفس والشجاعة" } },
+      { "icon": "clock", "text": { "en": "Discipline and responsibility", "ar": "الانضباط وتحمل المسؤولية" } },
+      { "icon": "handshake", "text": { "en": "Respect and good manners with others", "ar": "الاحترام وحسن التعامل مع الآخرين" } },
+      { "icon": "brain", "text": { "en": "Emotional self-control", "ar": "القدرة على التحكم في الانفعالات" } },
+      { "icon": "mountain", "text": { "en": "Perseverance and never giving up", "ar": "المثابرة وعدم الاستسلام" } },
+      { "icon": "heart", "text": { "en": "Physical strength and healthy fitness", "ar": "القوة البدنية واللياقة الصحية" } },
+      { "icon": "hand", "text": { "en": "Self-defense with awareness and responsibility", "ar": "الدفاع عن النفس بوعي ومسؤولية" } }
+    ],
+    "closing": {
+      "en": "Our goal is for you to see the impact of training on your children's character before you see their achievements on the podium.",
+      "ar": "هدفنا أن تلاحظوا أثر التدريب في شخصية أبنائكم قبل أن تشاهدوا إنجازاتهم على منصات التتويج."
+    }
+  },
+  "journey": {
+    "eyebrow": "Your Journey Starts Here",
+    "title": { "en": "Your journey starts here", "ar": "رحلتك تبدأ من هنا" },
+    "text": {
+      "en": "Whether your goal is building your child's character, learning self-defense, improving your fitness or reaching the podium, we have the experience and the system to help you get there.",
+      "ar": "سواء كان هدفك بناء شخصية طفلك، أو تعلم الدفاع عن النفس، أو تحسين لياقتك البدنية، أو الوصول إلى منصات التتويج، فإننا نمتلك الخبرة والمنظومة التي تساعدك على تحقيق هدفك."
+    },
+    "quote": { "en": "Every champion has a beginning… and your story starts here.", "ar": "لكل بطل بداية… وهنا تبدأ حكايتك." },
+    "join": { "en": "Join the Boxing Academy family", "ar": "انضم إلى عائلة بوكسنج أكاديمي" }
+  },
+  "branches": {
+    "eyebrow": "Our Branches",
+    "title": { "en": "9 branches across Cairo", "ar": "9 فروع في القاهرة" },
+    "text": {
+      "en": "Find your nearest branch, open its location or message it directly on WhatsApp.",
+      "ar": "اختار أقرب فرع ليك، افتح اللوكيشن أو كلّم الفرع على واتساب مباشرة."
+    }
+  },
+  "social": {
+    "eyebrow": "Follow Us",
+    "title": { "en": "Follow the academy", "ar": "تابع الأكاديمية" }
+  }
+}

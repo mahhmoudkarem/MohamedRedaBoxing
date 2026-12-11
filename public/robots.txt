@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://boxingegypt.com/sitemap.xml
+Sitemap: https://mr-boxing-academy.vercel.app/sitemap.xml

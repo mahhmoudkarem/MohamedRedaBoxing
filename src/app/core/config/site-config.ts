@@ -1,55 +1,74 @@
 /**
  * بيانات الأكاديمية والتواصل في مكان واحد.
- * غيّر أي لينك أو رقم هنا وهيتحدث في كل الموقع
- * (النافبار، الفوتر، صفحة التواصل، زر واتساب، الـ Structured Data، الـ sitemap).
+ * غيّر أي لينك أو رقم هنا وهيتحدث في كل الصفحات.
  *
- * الأسعار والخطط:  src/app/core/data/plans.json
- * الفروع:          src/app/core/data/branches.json
+ * محتوى صفحة About:  src/app/core/data/about.json
+ * الفروع:            src/app/core/data/branches.json
  */
 export const SITE_CONFIG = {
   /**
-   * ⚠️ الدومين النهائي للموقع (بدون / في الآخر).
-   * مستخدم في: canonical, og:url, og:image, sitemap.xml, robots.txt, JSON-LD, allowedHosts.
-   * لو هترفع على لينك Vercel الأول سيبه زي ما هو، ولما الدومين يتربط اعمل npm run build تاني.
+   * الدومين الحالي للموقع (بدون / في الآخر).
+   * مستخدم في: canonical, og:url, og:image, sitemap.xml, robots.txt, JSON-LD.
+   * لما الدومين النهائي يتربط غيّره هنا واعمل Redeploy.
    */
-  siteUrl: 'https://boxingegypt.com',
+  siteUrl: 'https://mr-boxing-academy.vercel.app',
 
   name: 'Mohamed Reda Boxing Academy',
-  shortName: 'MR Boxing Academy',
+  nameAr: 'أكاديمية محمد رضا للملاكمة',
   tagline: 'Building Champions Since 2004',
-  motto: 'Teaching discipline before power',
+  taglineAr: 'نصنع الأبطال منذ عام 2004',
   foundedYear: 2004,
 
   /**
-   * رقم واتساب عام (اختياري) بالصيغة الدولية بدون + أو مسافات، مثال: '201000000000'.
-   * لو فاضي: زر واتساب بيخلّي الزائر يختار الفرع ويبعت لرقم الفرع نفسه (من branches.json).
+   * رقم واتساب عام (اختياري) بالصيغة الدولية بدون + زي '201000000000'.
+   * لو فاضي: الزائر بيختار الفرع والرسالة بتروح لواتساب الفرع (من branches.json).
    */
   whatsappNumber: '' as string,
-
-  /** إيميل التواصل (اختياري) — سيبه فاضي لو مفيش */
-  email: '' as string,
 
   /** Google Analytics 4 ID (اختياري) زي 'G-XXXXXXX'. Vercel Analytics شغال تلقائي. */
   analytics: { gaId: '' as string },
 
-  /**
-   * حسابات السوشيال ميديا (الفوتر، صفحة التواصل، المنيو، sameAs للـ SEO).
-   * TikTok: ضيف عنصر { id: 'tiktok', label: 'TikTok', handle: '@...', url: 'https://www.tiktok.com/@...' }
-   */
+  /** فيديو الأكاديمية على يوتيوب (الـ ID بس) */
+  youtubeVideoId: '5GPefmy5ofE',
+
+  /** حسابات السوشيال ميديا */
   social: [
     {
       id: 'instagram',
       label: 'Instagram',
+      labelAr: 'إنستجرام',
       handle: '@boxingacademy.eg',
       url: 'https://www.instagram.com/boxingacademy.eg',
     },
     {
       id: 'facebook',
       label: 'Facebook',
+      labelAr: 'فيسبوك',
       handle: 'The Boxing Academy',
       url: 'https://www.facebook.com/share/1AUHK5gDRC/',
     },
+    {
+      id: 'tiktok',
+      label: 'TikTok',
+      labelAr: 'تيك توك',
+      handle: '@boxingacademyegypt',
+      url: 'https://www.tiktok.com/@boxingacademyegypt',
+    },
+    {
+      id: 'youtube',
+      label: 'YouTube',
+      labelAr: 'يوتيوب',
+      handle: 'Watch our video',
+      url: 'https://youtu.be/5GPefmy5ofE',
+    },
   ] as SocialLink[],
+
+  /** توقيع المطوّر في الفوتر */
+  credit: {
+    name: 'Mahmoud Karem',
+    agency: 'Fekra Digital Agency',
+    url: 'https://fekradigitalagency.vercel.app',
+  },
 };
 
 export type SocialId = 'instagram' | 'facebook' | 'tiktok' | 'youtube';
@@ -57,6 +76,7 @@ export type SocialId = 'instagram' | 'facebook' | 'tiktok' | 'youtube';
 export interface SocialLink {
   id: SocialId;
   label: string;
+  labelAr: string;
   handle?: string;
   url: string;
 }

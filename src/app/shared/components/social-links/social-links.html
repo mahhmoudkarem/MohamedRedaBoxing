@@ -6,16 +6,15 @@
         target="_blank"
         rel="noopener noreferrer me"
         class="s-link"
-        [class]="'s-' + s.id"
         [attr.aria-label]="s.label"
         [attr.title]="s.label"
       >
-        <span class="s-icon"><fa-icon [icon]="s.icon" /></span>
+        <span class="s-icon" [class]="'s-icon s-' + s.id"><fa-icon [icon]="s.icon" /></span>
         @if (labels()) {
           <span class="s-text">
-            <span class="s-name">{{ s.label }}</span>
+            <span class="s-name">{{ lang.isArabic() ? s.labelAr : s.label }}</span>
             @if (s.handle) {
-              <span class="s-handle">{{ s.handle }}</span>
+              <span class="s-handle" dir="ltr">{{ s.handle }}</span>
             }
           </span>
         }

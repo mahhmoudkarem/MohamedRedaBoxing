@@ -46,7 +46,7 @@
 .x {
   position: absolute;
   top: 14px;
-  right: 14px;
+  inset-inline-end: 14px;
   width: 38px;
   height: 38px;
   border: 0;
@@ -56,6 +56,7 @@
   font-size: 17px;
 }
 .kicker {
+  text-align: start;
   font-family: var(--font-ui);
   font-size: 12px;
   font-weight: 600;
@@ -64,28 +65,15 @@
   color: var(--color-red);
 }
 .title {
-  font-size: 34px;
-  margin-top: 6px;
-  padding-right: 40px;
-}
-.price {
-  margin-top: 6px;
+  font-size: 24px;
   font-weight: 800;
-  font-size: 18px;
+  margin-top: 4px;
+  padding-inline-end: 44px;
 }
-.price span {
-  font-weight: 600;
+.sub {
+  margin: 4px 0 16px;
   font-size: 14px;
   color: var(--color-mute);
-}
-.step {
-  margin: 18px 0 10px;
-  font-family: var(--font-ui);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #555;
 }
 .branches {
   list-style: none;
@@ -99,9 +87,8 @@
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  text-align: left;
+  gap: 10px;
+  text-align: start;
   padding: 11px 12px;
   border-radius: 12px;
   border: 1.5px solid #e7e7e4;
@@ -119,10 +106,14 @@
   flex-direction: column;
   min-width: 0;
 }
+.b-text {
+  flex: 1;
+}
 .b-name {
   font-weight: 700;
-  font-size: 13.5px;
-  line-height: 1.25;
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: start;
 }
 .b-area {
   font-size: 12px;
@@ -155,12 +146,6 @@
 .btn.disabled {
   background: #c9c9c6;
   pointer-events: none;
-}
-.note {
-  margin-top: 12px;
-  font-size: 12.5px;
-  color: #8a8a8a;
-  text-align: center;
 }
 @keyframes fade {
   from {

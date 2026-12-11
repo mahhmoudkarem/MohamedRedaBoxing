@@ -1,0 +1,26 @@
+<section class="section dark">
+  <div class="container-x">
+    <app-section-heading eyebrow="Our Legacy in Numbers" [title]="lang.l(title)" class="center" />
+
+    <div class="grid">
+      @for (s of stats; track s.icon; let i = $index) {
+        <div class="card" appReveal [revealDelay]="(i % 3) * 80">
+          <span class="ic"><fa-icon [icon]="s.iconDef" /></span>
+          <b
+            class="num"
+            dir="ltr"
+            [appCountUp]="s.value"
+            [suffix]="s.suffix"
+            [plain]="!!s.plain"
+            [from]="s.plain ? 1990 : 0"
+            >{{ s.final }}</b
+          >
+          <span class="ar">{{ lang.l(s.label) }}</span>
+          @if (lang.isArabic()) {
+            <span class="en" dir="ltr">{{ s.label.en }}</span>
+          }
+        </div>
+      }
+    </div>
+  </div>
+</section>

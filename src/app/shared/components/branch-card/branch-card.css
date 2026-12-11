@@ -6,17 +6,11 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: 22px;
+  padding: 20px;
   border-radius: 18px;
   background: #fff;
   border: 1px solid #e7e7e4;
-  transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
-}
-.bc:hover {
-  border-color: #d0d0cc;
-  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.35);
+  border-inline-start: 4px solid var(--color-red);
 }
 .top {
   display: flex;
@@ -30,57 +24,83 @@
   color: var(--color-red);
 }
 .area {
-  font-family: var(--font-ui);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #666;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #555;
   background: #f1f1ef;
-  border-radius: 6px;
-  padding: 4px 9px;
+  border-radius: 7px;
+  padding: 2px 10px;
 }
 .name {
-  margin-top: 12px;
+  margin-top: 10px;
   font-family: var(--font-ui);
   font-weight: 600;
-  font-size: 20px;
-  line-height: 1.2;
-  letter-spacing: 0.03em;
+  font-size: 19px;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
+  color: #9b0e18;
 }
-.ln {
+:host-context([lang='ar']) .name {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.addr {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: flex-start;
-  margin-top: 10px;
-  font-size: 14px;
-  line-height: 1.5;
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.55;
   color: #666;
+}
+.addr fa-icon {
+  flex: none;
+  margin-top: 3px;
+  color: #111;
+}
+.phones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 6px 14px;
+  margin-top: 12px;
+}
+.ph {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #111;
   text-decoration: none;
 }
-.ln fa-icon {
-  flex: none;
-  width: 14px;
-  margin-top: 2px;
-  color: #111;
-}
-.phone {
-  font-weight: 600;
-  color: #111;
+.ph fa-icon {
+  font-size: 12px;
+  color: var(--color-red);
 }
 .acts {
   display: grid;
-  grid-template-columns: 1fr 1fr auto;
+  grid-template-columns: 1fr 1fr;
   gap: 8px;
   margin-top: auto;
-  padding-top: 20px;
+  padding-top: 16px;
 }
-.acts .btn {
-  padding: 0 12px;
+.loc {
+  background: #111;
+  color: #fff;
+}
+.loc:hover {
+  background: #2a2a2a;
 }
 .wa {
-  width: 44px;
-  font-size: 18px;
-  color: #1fa855;
+  background: var(--color-red);
+  color: #fff;
+}
+.wa:hover {
+  background: var(--color-red-bright);
+}
+.acts fa-icon {
+  font-size: 16px;
 }

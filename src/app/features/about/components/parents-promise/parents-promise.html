@@ -1,0 +1,19 @@
+<section class="section">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="promise.eyebrow" [title]="lang.l(promise.title)" />
+    @for (p of promise.paragraphs; track $index) {
+      <p class="section-lead">{{ lang.l(p) }}</p>
+    }
+
+    <ul class="list">
+      @for (item of items; track item.icon; let i = $index) {
+        <li appReveal [revealDelay]="(i % 2) * 60">
+          <span class="ic"><fa-icon [icon]="item.iconDef" /></span>
+          <span class="txt">{{ lang.l(item.text) }}</span>
+        </li>
+      }
+    </ul>
+
+    <blockquote class="closing">{{ lang.l(promise.closing) }}</blockquote>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+<section class="hero">
+  <div class="photo">
+    <img [src]="hero.image" [alt]="lang.l(hero.imageAlt)" width="600" height="1231" fetchpriority="high" />
+    <span class="badge" dir="ltr"><fa-icon [icon]="faMedal" /> {{ hero.badge }}</span>
+  </div>
+
+  <div class="container-x content">
+    <p class="eyebrow">{{ hero.eyebrow }}</p>
+    <p class="sub">{{ lang.l(hero.subtitle) }}</p>
+    <h1 class="title">{{ lang.l(hero.title) }}</h1>
+    <p class="tag display" dir="ltr">Building Champions <em>Since 2004</em></p>
+    <p class="founder">{{ lang.l(hero.founder) }}</p>
+
+    <div class="cta">
+      <button type="button" class="btn btn-red" (click)="join.open()">
+        <fa-icon [icon]="faWhatsapp" /> {{ lang.l(ui.contactWhatsapp) }}
+      </button>
+      <button type="button" class="btn btn-outline-light" (click)="toBranches()">
+        <fa-icon [icon]="faLocationDot" /> {{ lang.l(ui.nearestBranch) }}
+      </button>
+    </div>
+  </div>
+</section>

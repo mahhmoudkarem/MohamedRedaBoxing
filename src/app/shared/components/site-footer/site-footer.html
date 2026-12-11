@@ -1,0 +1,24 @@
+<footer class="footer">
+  <div class="container-x top">
+    <img
+      src="/images/logo/logo-dark.webp"
+      alt="Mohamed Reda Boxing Academy"
+      width="480"
+      height="441"
+      class="logo"
+      loading="lazy"
+    />
+    <p class="tag display" dir="ltr">Building Champions <em>Since 2004</em></p>
+    @if (lang.isArabic()) {
+      <p class="tag-ar">{{ site.taglineAr }}</p>
+    }
+    <app-social-links tone="light" class="soc" />
+  </div>
+
+  <div class="container-x bottom">
+    <span dir="ltr">© {{ year }} {{ site.name }}</span>
+    <a [href]="site.credit.url" target="_blank" rel="noopener" class="credit" dir="ltr">
+      Developed by <b>{{ site.credit.name }}</b> · {{ site.credit.agency }}
+    </a>
+  </div>
+</footer>

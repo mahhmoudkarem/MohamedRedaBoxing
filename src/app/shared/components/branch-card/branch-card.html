@@ -1,27 +1,23 @@
 <article class="bc">
   <div class="top">
     <span class="n">{{ number() }}</span>
-    <span class="area">{{ branch().area }}</span>
+    <span class="area">{{ lang.l(branch().area) }}</span>
   </div>
-  <h3 class="name">{{ branch().name }}</h3>
-  <p class="ln"><fa-icon [icon]="faLocationDot" />{{ branch().address }}</p>
-  <a class="ln phone" [href]="'tel:' + branch().phone"><fa-icon [icon]="faPhone" />{{ phone() }}</a>
+  <h3 class="name">{{ lang.l(branch().name) }}</h3>
+  <p class="addr"><fa-icon [icon]="faLocationDot" /><span>{{ lang.l(branch().address) }}</span></p>
+
+  <div class="phones">
+    @for (p of phones(); track p.raw) {
+      <a class="ph" [href]="'tel:' + p.raw" dir="ltr"><fa-icon [icon]="faPhone" />{{ p.text }}</a>
+    }
+  </div>
 
   <div class="acts">
-    <a class="btn btn-red btn-sm" [href]="mapsUrl()" target="_blank" rel="noopener noreferrer">
-      <fa-icon [icon]="faDirections" /> Directions
+    <a class="btn btn-sm loc" [href]="mapsUrl()" target="_blank" rel="noopener noreferrer">
+      <fa-icon [icon]="faDirections" /> {{ lang.l(ui.location) }}
     </a>
-    <a class="btn btn-outline btn-sm" [href]="'tel:' + branch().phone">
-      <fa-icon [icon]="faPhone" /> Call
-    </a>
-    <a
-      class="btn btn-outline btn-sm wa"
-      [href]="waUrl()"
-      target="_blank"
-      rel="noopener noreferrer"
-      [attr.aria-label]="'WhatsApp ' + branch().name"
-    >
-      <fa-icon [icon]="faWhatsapp" />
+    <a class="btn btn-sm wa" [href]="waUrl()" target="_blank" rel="noopener noreferrer">
+      <fa-icon [icon]="faWhatsapp" /> {{ lang.l(ui.whatsapp) }}
     </a>
   </div>
 </article>

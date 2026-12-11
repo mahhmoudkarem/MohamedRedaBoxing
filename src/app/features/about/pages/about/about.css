@@ -1,0 +1,54 @@
+.intro-grid {
+  display: grid;
+  gap: 24px;
+}
+.intro-logo {
+  width: 150px;
+  height: auto;
+  margin-inline: auto;
+}
+@media (min-width: 900px) {
+  .intro-grid {
+    grid-template-columns: 260px 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+  .intro-logo {
+    width: 100%;
+    margin: 0;
+    position: sticky;
+    top: 110px;
+  }
+}
+.p + .p {
+  margin-top: 12px;
+}
+.lead-gap {
+  margin-bottom: 24px;
+}
+.gap {
+  height: 24px;
+}
+.twenty {
+  position: relative;
+  margin: 28px 0 16px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #000;
+}
+.twenty img {
+  width: 100%;
+  height: auto;
+}
+.twenty figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 16px 16px;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(18px, 4.5vw, 28px);
+  color: #fff;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.85));
+}

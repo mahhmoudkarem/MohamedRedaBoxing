@@ -1,0 +1,95 @@
+<!-- 1-2 البطل الأولمبي + العنوان -->
+<app-about-hero />
+
+<!-- 3 المقدمة -->
+<section class="section intro">
+  <div class="container-x intro-grid">
+    <img
+      class="intro-logo"
+      src="/images/logo/logo.png"
+      alt="Mohamed Reda Boxing Academy logo"
+      width="480"
+      height="441"
+      loading="lazy"
+    />
+    <div>
+      <app-section-heading [eyebrow]="a.intro.eyebrow" [title]="lang.l(a.intro.title)" />
+      @for (p of a.intro.paragraphs; track $index) {
+        <p class="section-lead p" appReveal>{{ lang.l(p) }}</p>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- 4 الأرقام -->
+<app-legacy-stats />
+
+<!-- فيديو الأكاديمية -->
+<app-video-section />
+
+<!-- المؤسس: صور أثينا 2004 -->
+<section class="section">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="a.founder.eyebrow" [title]="lang.l(a.founder.title)" />
+    <p class="section-lead lead-gap">{{ lang.l(a.founder.text) }}</p>
+    <app-photo-gallery [photos]="a.founder.photos" ratio="1 / 1" />
+  </div>
+</section>
+
+<!-- 5 الرؤية والرسالة -->
+<app-vision-mission />
+
+<!-- 6 فريق المدربين -->
+<section class="section">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="a.coaches.eyebrow" [title]="lang.l(a.coaches.title)" />
+    @for (p of a.coaches.paragraphs; track $index) {
+      <p class="section-lead">{{ lang.l(p) }}</p>
+    }
+    <div class="gap"></div>
+    <app-photo-gallery [photos]="a.coaches.photos" ratio="800 / 932" />
+  </div>
+</section>
+
+<!-- 7 البطولات والميداليات -->
+<section class="section dark">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="a.achievements.eyebrow" [title]="lang.l(a.achievements.title)" />
+    @for (p of a.achievements.paragraphs; track $index) {
+      <p class="section-lead">{{ lang.l(p) }}</p>
+    }
+
+    <figure class="twenty" appReveal>
+      <img
+        [src]="a.achievements.twentyYears.src"
+        [alt]="lang.l(a.achievements.twentyYears.alt)"
+        loading="lazy"
+        width="1000"
+        height="565"
+      />
+      <figcaption>{{ lang.l(a.achievements.twentyYears.caption) }}</figcaption>
+    </figure>
+
+    <app-photo-gallery [photos]="a.achievements.photos" ratio="4 / 5" />
+  </div>
+</section>
+
+<!-- 8 الأطفال والمتدربين -->
+<section class="section">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="a.trainees.eyebrow" [title]="lang.l(a.trainees.title)" />
+    <app-photo-gallery [photos]="a.trainees.photos" ratio="4 / 5" />
+  </div>
+</section>
+
+<!-- 9 وعدنا لأولياء الأمور -->
+<app-parents-promise />
+
+<!-- 10 رحلتك تبدأ من هنا + أزرار التواصل -->
+<app-journey-cta />
+
+<!-- الفروع والعناوين -->
+<app-branches-section />
+
+<!-- السوشيال ميديا -->
+<app-social-section />

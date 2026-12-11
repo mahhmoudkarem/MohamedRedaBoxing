@@ -1,76 +1,106 @@
 {
-  "_readme": "Branches from the academy's 'We're Closer Than You Think' post. phone = local Egyptian number (also used for WhatsApp). mapsUrl: paste the Google Maps share link of each branch when available — if empty, the site opens a Google Maps search for the address.",
+  "_readme": "الفروع من Branch Directory + بوست 'We're Closer Than You Think'. phones = أرقام الفرع (أول رقم هو الأساسي). whatsapp = الرقم اللي بتروح عليه رسالة واتساب. mapsUrl = لينك Google Maps للفرع (لو فاضي بيدوّر بالعنوان).",
   "branches": [
     {
-      "id": "police-sports-union",
-      "name": "Police Sports Union",
-      "area": "Nasr City",
-      "address": "Police Sports Union, Salah Salem, next to Police Mosque",
-      "phone": "01034461877",
+      "id": "police-club",
+      "name": { "en": "Police Club", "ar": "نادي الشرطة" },
+      "area": { "en": "Nasr City", "ar": "مدينة نصر" },
+      "address": {
+        "en": "Police Sports Union, Salah Salem, next to Police Mosque",
+        "ar": "اتحاد الشرطة الرياضي، صلاح سالم، بجوار مسجد الشرطة"
+      },
+      "phones": ["01034461877", "01034461876"],
+      "whatsapp": "01034461877",
       "mapsUrl": ""
     },
     {
       "id": "madinaty-south-park",
-      "name": "Madinaty – South Park",
-      "area": "Madinaty",
-      "address": "Madinaty Integrated Language School (MILS), Gate 6, behind South Park Mall",
-      "phone": "01002929615",
+      "name": { "en": "Madinaty South Park / MILS", "ar": "مدينتي ساوث بارك / MILS" },
+      "area": { "en": "Madinaty", "ar": "مدينتي" },
+      "address": {
+        "en": "Madinaty Integrated Language School (MILS), Gate 6, behind South Park Mall",
+        "ar": "مدرسة مدينتي المتكاملة للغات (MILS)، بوابة 6، خلف مول ساوث بارك"
+      },
+      "phones": ["01002929615", "01040062790"],
+      "whatsapp": "01002929615",
       "mapsUrl": ""
     },
     {
       "id": "madinaty-club",
-      "name": "Madinaty Club",
-      "area": "Madinaty",
-      "address": "Madinaty Club, Gate 5",
-      "phone": "01050100911",
+      "name": { "en": "Madinaty Club", "ar": "نادي مدينتي" },
+      "area": { "en": "Madinaty", "ar": "مدينتي" },
+      "address": { "en": "Madinaty Club, Gate 5", "ar": "نادي مدينتي، بوابة 5" },
+      "phones": ["01050100911", "01090102874"],
+      "whatsapp": "01050100911",
       "mapsUrl": ""
     },
     {
       "id": "madinaty-british-school",
-      "name": "Madinaty British School",
-      "area": "Madinaty",
-      "address": "The British School, Madinaty, next to Banks Complex – Gate 2",
-      "phone": "01098788771",
+      "name": { "en": "Madinaty British School", "ar": "المدرسة البريطانية مدينتي" },
+      "area": { "en": "Madinaty", "ar": "مدينتي" },
+      "address": {
+        "en": "The British School, Madinaty, next to Banks Complex – Gate 2",
+        "ar": "المدرسة البريطانية بمدينتي، بجوار مجمع البنوك – بوابة 2"
+      },
+      "phones": ["01098788771", "01000822812"],
+      "whatsapp": "01098788771",
       "mapsUrl": ""
     },
     {
-      "id": "al-rehab",
-      "name": "Al Rehab",
-      "area": "Rehab",
-      "address": "Al Rehab Club, Gate 3",
-      "phone": "01000822810",
+      "id": "rehab-club",
+      "name": { "en": "Rehab Club", "ar": "نادي الرحاب" },
+      "area": { "en": "Al Rehab", "ar": "الرحاب" },
+      "address": { "en": "Al Rehab Club, Gate 3", "ar": "نادي الرحاب، بوابة 3" },
+      "phones": ["01091601777", "01000822810"],
+      "whatsapp": "01000822810",
       "mapsUrl": ""
     },
     {
-      "id": "al-rehab-2",
-      "name": "Al Rehab 2",
-      "area": "Rehab",
-      "address": "GEMS International School, Gate 2, Al Rehab 2",
-      "phone": "01080847888",
+      "id": "rehab-gems-school",
+      "name": { "en": "Rehab GEMS School", "ar": "مدرسة جيمس الرحاب" },
+      "area": { "en": "Al Rehab", "ar": "الرحاب" },
+      "address": {
+        "en": "GEMS International School, Gate 2, Al Rehab 2",
+        "ar": "مدرسة جيمس الدولية، بوابة 2، الرحاب 2"
+      },
+      "phones": ["01080847888", "01000822803"],
+      "whatsapp": "01080847888",
       "mapsUrl": ""
     },
     {
       "id": "el-shorouk",
-      "name": "El Shorouk",
-      "area": "Shorouk",
-      "address": "May Fair Compound, Social Club, El Shorouk 1",
-      "phone": "01000316550",
+      "name": { "en": "El Shorouk City", "ar": "مدينة الشروق" },
+      "area": { "en": "El Shorouk", "ar": "الشروق" },
+      "address": {
+        "en": "May Fair Compound, Social Club, El Shorouk 1",
+        "ar": "كمبوند ماي فير، النادي الاجتماعي، الشروق 1"
+      },
+      "phones": ["01000316550", "01011194801"],
+      "whatsapp": "01000316550",
       "mapsUrl": ""
     },
     {
       "id": "mokattam",
-      "name": "Mokattam",
-      "area": "Mokattam",
-      "address": "Al Rakhawy St., off Street 9, next to QNB Bank & Egypt Post",
-      "phone": "01061010088",
+      "name": { "en": "Mokattam", "ar": "المقطم" },
+      "area": { "en": "Mokattam", "ar": "المقطم" },
+      "address": {
+        "en": "Al Rakhawy St., off Street 9, next to QNB Bank & Egypt Post",
+        "ar": "شارع الرخاوي، متفرع من شارع 9، بجوار بنك QNB والبريد المصري"
+      },
+      "phones": ["01061010088", "01000316244"],
+      "whatsapp": "01061010088",
       "mapsUrl": ""
     },
     {
       "id": "sheraton",
-      "name": "Sheraton",
-      "area": "Heliopolis",
-      "address": "The District Mall, El Nasr Road, next to Wadi Degla Club – Sheraton",
-      "phone": "01000822830",
+      "name": { "en": "Sheraton", "ar": "شيراتون" },
+      "area": { "en": "Heliopolis", "ar": "مصر الجديدة" },
+      "address": {
+        "en": "The District Mall, El Nasr Road, next to Wadi Degla Club – Sheraton",
+        "ar": "ذا ديستريكت مول، طريق النصر، بجوار نادي وادي دجلة – شيراتون"
+      },
+      "phones": ["01000822830", "01000822818"],
+      "whatsapp": "01000822830",
       "mapsUrl": ""
     }
   ]

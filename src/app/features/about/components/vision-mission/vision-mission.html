@@ -1,0 +1,14 @@
+<section class="section gray">
+  <div class="container-x grid">
+    @for (c of cards; track c.eyebrow; let i = $index) {
+      <article class="card" [class.red]="i === 1" appReveal [revealDelay]="i * 100">
+        <span class="ic"><fa-icon [icon]="c.icon" /></span>
+        @if (lang.isArabic()) {
+          <p class="eyebrow">{{ c.eyebrow }}</p>
+        }
+        <h2 class="t" [class.solo]="!lang.isArabic()">{{ lang.l(c.title) }}</h2>
+        <p class="txt">{{ lang.l(c.text) }}</p>
+      </article>
+    }
+  </div>
+</section>

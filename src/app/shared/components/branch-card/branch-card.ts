@@ -5,8 +5,11 @@ import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { Branch } from '../../../core/models/Branch';
 import { WhatsappService } from '../../../core/services/WhatsappService/whatsapp-service';
 import { formatPhone } from '../../../core/utils/format';
+import { LanguageService } from '../../../core/services/LanguageService/language-service';
+import { UI } from '../../../core/data/ui.data';
 
-/** كارت فرع: الاسم، العنوان، الرقم + Directions / Call / WhatsApp */
+
+/** كارت فرع: الاسم، العنوان، الأرقام + اللوكيشن / واتساب */
 @Component({
   selector: 'app-branch-card',
   imports: [FontAwesomeModule],
@@ -15,6 +18,8 @@ import { formatPhone } from '../../../core/utils/format';
 })
 export class BranchCard {
   private readonly whatsapp = inject(WhatsappService);
+  protected readonly lang = inject(LanguageService);
+  protected readonly ui = UI;
 
   readonly branch = input.required<Branch>();
   readonly index = input(0);
@@ -25,15 +30,17 @@ export class BranchCard {
   protected readonly faWhatsapp = faWhatsapp;
 
   protected readonly number = computed(() => String(this.index() + 1).padStart(2, '0'));
-  protected readonly phone = computed(() => formatPhone(this.branch().phone));
+  protected readonly phones = computed(() =>
+    this.branch().phones.map((p) => ({ raw: p, text: formatPhone(p) })),
+  );
 
   /** لينك الفرع على Google Maps، أو بحث بالعنوان لو اللينك لسه مش موجود */
   protected readonly mapsUrl = computed(() => {
     const b = this.branch();
     if (b.mapsUrl) return b.mapsUrl;
-    const q = encodeURIComponent(`${b.address}, ${b.area}, Cairo, Egypt`);
+    const q = encodeURIComponent(`${b.address.en}, ${b.area.en}, Cairo, Egypt`);
     return `https://www.google.com/maps/search/?api=1&query=${q}`;
   });
 
-  protected readonly waUrl = computed(() => this.whatsapp.link(this.branch(), null));
+  protected readonly waUrl = computed(() => this.whatsapp.link(this.branch()));
 }

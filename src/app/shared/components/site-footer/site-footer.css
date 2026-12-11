@@ -1,0 +1,62 @@
+.footer {
+  background: #0a0a0a;
+  color: #bdbdbd;
+  padding-top: 56px;
+  /* مساحة للأزرار الثابتة تحت */
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+@media (min-width: 900px) {
+  .footer {
+    padding-bottom: 24px;
+  }
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 36px;
+  border-bottom: 1px solid #1f1f1f;
+}
+.logo {
+  height: 104px;
+  width: auto;
+}
+.tag {
+  margin-top: 18px;
+  font-size: 30px;
+  color: #fff;
+}
+.tag em {
+  font-style: normal;
+  color: var(--color-red-bright);
+}
+.tag-ar {
+  margin-top: 2px;
+  font-weight: 700;
+  color: #9a9a9a;
+}
+.soc {
+  margin-top: 22px;
+}
+.bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-top: 20px;
+  font-size: 12.5px;
+  color: #666;
+  text-align: center;
+}
+.credit {
+  color: #777;
+  text-decoration: none;
+}
+.credit b {
+  color: #bbb;
+  font-weight: 700;
+}
+.credit:hover b {
+  color: var(--color-red-bright);
+}

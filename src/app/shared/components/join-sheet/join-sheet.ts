@@ -8,14 +8,15 @@ import { BRANCHES } from '../../../core/data/academy.data';
 import { Branch } from '../../../core/models/Branch';
 import { JoinService } from '../../../core/services/JoinService/join-service';
 import { WhatsappService } from '../../../core/services/WhatsappService/whatsapp-service';
-import { formatDuration, formatPrice } from '../../../core/utils/format';
+import { LanguageService } from '../../../core/services/LanguageService/language-service';
+import { UI } from '../../../core/data/ui.data';
+
 
 const LAST_BRANCH_KEY = 'mrba-branch';
 
 /**
  * Bottom sheet (موبايل) / Dialog (ديسكتوب):
- * الخطة المختارة + اختيار الفرع => رسالة واتساب جاهزة لرقم الفرع.
- * مفيش دفع أونلاين في النسخة دي.
+ * الزائر يختار الفرع => رسالة واتساب جاهزة لرقم الفرع.
  */
 @Component({
   selector: 'app-join-sheet',
@@ -26,6 +27,8 @@ const LAST_BRANCH_KEY = 'mrba-branch';
 export class JoinSheet {
   protected readonly join = inject(JoinService);
   private readonly whatsapp = inject(WhatsappService);
+  protected readonly lang = inject(LanguageService);
+  protected readonly ui = UI;
   private readonly document = inject(DOCUMENT);
 
   protected readonly branches = BRANCHES;
@@ -36,12 +39,10 @@ export class JoinSheet {
   protected readonly faPhone = faPhone;
   protected readonly faCheck = faCheck;
   protected readonly faWhatsapp = faWhatsapp;
-  protected readonly formatPrice = formatPrice;
-  protected readonly formatDuration = formatDuration;
 
   protected readonly canSend = computed(() => !!this.selected() || this.hasGeneralNumber);
   protected readonly waLink = computed(() =>
-    this.whatsapp.link(this.selected(), this.join.plan()),
+    this.whatsapp.link(this.selected(), this.join.topic()),
   );
 
   constructor() {

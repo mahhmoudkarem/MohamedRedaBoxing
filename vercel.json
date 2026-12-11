@@ -10,23 +10,69 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
     },
     {
       "source": "/(.*)\\.(js|css|woff2)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(images|icons)/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ],
   "redirects": [
-    { "source": "/memberships", "destination": "/memberships/academy", "permanent": false },
-    { "source": "/private", "destination": "/private-training", "permanent": true },
-    { "source": "/qr", "destination": "/?utm_source=qr&utm_medium=reception", "permanent": false }
+    {
+      "source": "/",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/qr",
+      "destination": "/about?utm_source=qr&utm_medium=reception",
+      "permanent": false
+    },
+    {
+      "source": "/memberships/:path*",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/private-training",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/branches",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/about",
+      "permanent": false
+    }
   ]
 }

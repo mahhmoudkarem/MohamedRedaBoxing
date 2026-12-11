@@ -1,0 +1,19 @@
+<section class="cta">
+  <img class="bg" src="/images/photos/team.webp" alt="" loading="lazy" />
+  <div class="container-x inner">
+    <p class="eyebrow">{{ journey.eyebrow }}</p>
+    <h2 class="t">{{ lang.l(journey.title) }}</h2>
+    <p class="txt">{{ lang.l(journey.text) }}</p>
+    <p class="quote">{{ lang.l(journey.quote) }}</p>
+
+    <div class="btns">
+      <button type="button" class="btn btn-white" (click)="join.open()">
+        <fa-icon [icon]="faWhatsapp" /> {{ lang.l(journey.join) }}
+      </button>
+      <button type="button" class="btn btn-outline-light" (click)="toBranches()">
+        <fa-icon [icon]="faLocationDot" /> {{ lang.l(ui.nearestBranch) }}
+      </button>
+    </div>
+    <p class="slogan display" dir="ltr">Building Champions Since 2004</p>
+  </div>
+</section>

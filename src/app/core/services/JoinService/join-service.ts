@@ -1,17 +1,18 @@
 import { Injectable, signal } from '@angular/core';
-import { SelectedPlan } from '../../models/Plan';
 
 /**
- * حالة شاشة "Join" (الـ bottom sheet):
- * أي زرار Choose Plan / WhatsApp بيفتحها، والزائر يختار الفرع ويبعت على واتساب.
+ * حالة شاشة "تواصل على واتساب" (bottom sheet):
+ * أي زرار واتساب بيفتحها، والزائر يختار الفرع ويبعت الرسالة.
+ * topic = سطر الرسالة الأساسي (لو فاضي بيتحط سطر عام).
+ * في صفحات البرامج الجاية: open('حابب أشترك في برنامج Little Champs (5-7 سنين)')
  */
 @Injectable({ providedIn: 'root' })
 export class JoinService {
   readonly isOpen = signal(false);
-  readonly plan = signal<SelectedPlan | null>(null);
+  readonly topic = signal<string | null>(null);
 
-  open(plan: SelectedPlan | null = null): void {
-    this.plan.set(plan);
+  open(topic: string | null = null): void {
+    this.topic.set(topic);
     this.isOpen.set(true);
   }
 

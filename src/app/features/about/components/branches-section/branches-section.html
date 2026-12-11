@@ -1,0 +1,12 @@
+<section class="section gray" id="branches">
+  <div class="container-x">
+    <app-section-heading [eyebrow]="content.eyebrow" [title]="lang.l(content.title)" />
+    <p class="section-lead lead">{{ lang.l(content.text) }}</p>
+
+    <div class="grid">
+      @for (b of branches; track b.id; let i = $index) {
+        <app-branch-card [branch]="b" [index]="i" />
+      }
+    </div>
+  </div>
+</section>

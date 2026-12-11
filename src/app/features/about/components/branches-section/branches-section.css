@@ -1,0 +1,25 @@
+#branches,
+:host {
+  display: block;
+}
+.section {
+  scroll-margin-top: 70px;
+}
+.lead {
+  margin: -8px 0 24px;
+}
+.grid {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,7 +1,6 @@
 /**
  * بيولّد public/sitemap.xml و public/robots.txt تلقائيًا قبل كل build.
  * - الدومين بيتقري من src/app/core/config/site-config.ts (siteUrl) أو من SITE_URL
- * - صفحات أنواع الاشتراكات بتتقري من src/app/core/data/plans.json
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -17,20 +16,10 @@ const siteUrl = (
 ).replace(/\/+$/, '');
 if (!siteUrl) throw new Error('siteUrl not found in site-config.ts');
 
-const plans = JSON.parse(read('src/app/core/data/plans.json'));
 const today = new Date().toISOString().slice(0, 10);
 
-const pages = [
-  { path: '/', priority: '1.0', freq: 'weekly' },
-  ...plans.categories.map((c) => ({
-    path: `/memberships/${c.slug}`,
-    priority: '0.9',
-    freq: 'monthly',
-  })),
-  { path: '/private-training', priority: '0.9', freq: 'monthly' },
-  { path: '/branches', priority: '0.8', freq: 'monthly' },
-  { path: '/contact', priority: '0.6', freq: 'yearly' },
-];
+/** صفحات الـ QR (كل QR = صفحة). ضيف هنا أي برنامج جديد. */
+const pages = [{ path: '/about', priority: '1.0', freq: 'monthly' }];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

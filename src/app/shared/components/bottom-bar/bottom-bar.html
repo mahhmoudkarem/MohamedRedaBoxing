@@ -1,0 +1,10 @@
+<nav class="bb" [attr.aria-label]="lang.l(ui.quickContact)">
+  <button type="button" class="b wa" (click)="join.open()">
+    <fa-icon [icon]="faWhatsapp" />
+    <span>{{ lang.l(ui.whatsapp) }}</span>
+  </button>
+  <button type="button" class="b loc" (click)="toBranches()">
+    <fa-icon [icon]="faLocationDot" />
+    <span>{{ lang.l(ui.nearestShort) }}</span>
+  </button>
+</nav>

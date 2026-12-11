@@ -1,0 +1,46 @@
+.grid {
+  display: grid;
+  gap: 14px;
+}
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+.card {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: #111;
+  color: #fff;
+}
+.card.red {
+  background: var(--color-red);
+}
+.card.red .eyebrow {
+  color: #fff;
+}
+.ic {
+  position: absolute;
+  top: 18px;
+  inset-inline-end: 18px;
+  font-size: 64px;
+  opacity: 0.1;
+}
+.t {
+  margin-top: 10px;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1.2;
+}
+.t.solo {
+  margin-top: 0;
+}
+.txt {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.86);
+}

@@ -1,0 +1,29 @@
+<header class="bar" [class.solid]="scrolled()">
+  <div class="container-x row">
+    <a routerLink="/about" class="brand" [attr.aria-label]="site.name">
+      <img
+        src="/images/logo/logo-dark-sm.webp"
+        alt="Mohamed Reda Boxing Academy"
+        width="240"
+        height="220"
+        fetchpriority="high"
+      />
+    </a>
+    <span class="since" dir="ltr">Since 2004</span>
+    <div class="actions">
+      <button
+        type="button"
+        class="lang"
+        (click)="lang.toggle()"
+        [attr.aria-label]="lang.l(ui.langSwitchLabel)"
+        [attr.lang]="lang.isArabic() ? 'en' : 'ar'"
+      >
+        {{ lang.l(ui.langSwitch) }}
+      </button>
+      <button type="button" class="wa" (click)="join.open()">
+        <fa-icon [icon]="faWhatsapp" />
+        <span>{{ lang.l(ui.whatsapp) }}</span>
+      </button>
+    </div>
+  </div>
+</header>
