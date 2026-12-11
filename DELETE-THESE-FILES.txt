@@ -1,4 +1,2 @@
-امسح الملفات دي من المشروع (البوسترات اللي عليها X):
-public/images/photos/story-malek-diaa.webp
-public/images/photos/story-ahmed-farid.webp
-public/images/photos/story-starting.webp
+امسح الملف ده من المشروع:
+public/images/photos/story-family.webp

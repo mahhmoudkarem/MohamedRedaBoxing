@@ -31,11 +31,13 @@
 }
 /* موبايل: لو آخر صورة لوحدها في الصف، تاخد العرض كله */
 @media (max-width: 899px) {
-  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd) {
+  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd),
+  .g .ph.wide + .ph:last-child:nth-child(2) {
     grid-column: span 2;
     aspect-ratio: 16 / 10 !important;
   }
-  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd) img {
+  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd) img,
+  .g .ph.wide + .ph:last-child:nth-child(2) img {
     object-position: center 25%;
   }
 }
