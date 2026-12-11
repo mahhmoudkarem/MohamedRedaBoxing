@@ -27,11 +27,25 @@
 <!-- فيديو الأكاديمية -->
 <app-video-section />
 
-<!-- المؤسس: صور أثينا 2004 -->
+<!-- المؤسس: صورة الميدالية + صور أثينا 2004 -->
 <section class="section">
   <div class="container-x">
-    <app-section-heading [eyebrow]="a.founder.eyebrow" [title]="lang.l(a.founder.title)" />
-    <p class="section-lead lead-gap">{{ lang.l(a.founder.text) }}</p>
+    <div class="founder">
+      <figure class="portrait" appReveal>
+        <img
+          [src]="a.founder.portrait.src"
+          [alt]="lang.l(a.founder.portrait.alt)"
+          width="382"
+          height="784"
+          loading="lazy"
+        />
+        <figcaption dir="ltr">Olympic Silver Medalist · Athens 2004</figcaption>
+      </figure>
+      <div>
+        <app-section-heading [eyebrow]="a.founder.eyebrow" [title]="lang.l(a.founder.title)" />
+        <p class="section-lead">{{ lang.l(a.founder.text) }}</p>
+      </div>
+    </div>
     <app-photo-gallery [photos]="a.founder.photos" ratio="1 / 1" />
   </div>
 </section>

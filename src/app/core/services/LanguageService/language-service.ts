@@ -197,7 +197,7 @@ export class LanguageService {
       url: `${site}/`,
       logo: `${site}/images/logo/logo.png`,
       image: `${site}${OG_IMAGE}`,
-      sameAs: SITE_CONFIG.social.filter((s) => s.id !== 'youtube').map((s) => s.url),
+      sameAs: SITE_CONFIG.social.map((s) => s.url),
       subOrganization: BRANCHES.map((b) => ({
         '@type': 'SportsActivityLocation',
         name: `${SITE_CONFIG.name} – ${b.name.en}`,

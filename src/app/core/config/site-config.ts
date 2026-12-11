@@ -28,10 +28,7 @@ export const SITE_CONFIG = {
   /** Google Analytics 4 ID (اختياري) زي 'G-XXXXXXX'. Vercel Analytics شغال تلقائي. */
   analytics: { gaId: '' as string },
 
-  /** فيديو الأكاديمية على يوتيوب (الـ ID بس) */
-  youtubeVideoId: '5GPefmy5ofE',
-
-  /** حسابات السوشيال ميديا */
+  /** حسابات السوشيال ميديا (لإضافة YouTube: id: 'youtube' + url القناة) */
   social: [
     {
       id: 'instagram',
@@ -53,13 +50,6 @@ export const SITE_CONFIG = {
       labelAr: 'تيك توك',
       handle: '@boxingacademyegypt',
       url: 'https://www.tiktok.com/@boxingacademyegypt',
-    },
-    {
-      id: 'youtube',
-      label: 'YouTube',
-      labelAr: 'يوتيوب',
-      handle: 'Watch our video',
-      url: 'https://youtu.be/5GPefmy5ofE',
     },
   ] as SocialLink[],
 

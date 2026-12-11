@@ -60,7 +60,7 @@
 }
 @media (min-width: 900px) {
   .with-labels {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .with-labels li {

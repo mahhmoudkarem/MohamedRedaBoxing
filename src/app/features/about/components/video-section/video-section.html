@@ -3,17 +3,18 @@
     <app-section-heading [eyebrow]="video.eyebrow" [title]="lang.l(video.title)" class="center" />
 
     <div class="frame">
-      @if (src(); as url) {
-        <iframe
-          [src]="url"
-          title="Mohamed Reda Boxing Academy"
-          allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-          allowfullscreen
-        ></iframe>
-      } @else {
-        <button type="button" class="poster" (click)="play()" [attr.aria-label]="lang.l(video.play)">
-          <img [src]="video.poster" alt="" loading="lazy" />
-          <span class="shade"></span>
+      <video
+        #player
+        [src]="video.src"
+        [poster]="video.poster"
+        preload="none"
+        playsinline
+        controlsList="nodownload"
+        [attr.aria-label]="lang.l(video.title)"
+      ></video>
+
+      @if (!started()) {
+        <button type="button" class="cover" (click)="play()" [attr.aria-label]="lang.l(video.play)">
           <img class="logo" src="/images/logo/logo-dark-sm.webp" alt="" />
           <span class="play">
             <span class="ring"></span>

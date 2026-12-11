@@ -1,12 +1,28 @@
 <section class="hero">
-  <div class="photo">
-    <img [src]="hero.image" [alt]="lang.l(hero.imageAlt)" width="600" height="1231" fetchpriority="high" />
-    <span class="badge" dir="ltr"><fa-icon [icon]="faMedal" /> {{ hero.badge }}</span>
-  </div>
+  <picture>
+    <source media="(min-width: 768px)" [attr.srcset]="hero.image" />
+    <img
+      class="bg"
+      [src]="hero.imageMobile"
+      [alt]="lang.l(hero.imageAlt)"
+      width="540"
+      height="720"
+      fetchpriority="high"
+    />
+  </picture>
 
   <div class="container-x content">
+    <img
+      class="logo"
+      src="/images/logo/logo-dark.webp"
+      alt="Mohamed Reda Boxing Academy"
+      width="480"
+      height="441"
+      fetchpriority="high"
+    />
+    <span class="badge" dir="ltr"><fa-icon [icon]="faMedal" /> {{ hero.badge }}</span>
+
     <p class="eyebrow">{{ hero.eyebrow }}</p>
-    <p class="sub">{{ lang.l(hero.subtitle) }}</p>
     <h1 class="title">{{ lang.l(hero.title) }}</h1>
     <p class="tag display" dir="ltr">Building Champions <em>Since 2004</em></p>
     <p class="founder">{{ lang.l(hero.founder) }}</p>

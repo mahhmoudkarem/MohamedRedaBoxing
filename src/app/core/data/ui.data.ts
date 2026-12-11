@@ -22,5 +22,4 @@ export const UI = {
   sendWhatsapp: { en: 'Send on WhatsApp', ar: 'ابعت على واتساب' },
   chooseBranchFirst: { en: 'Choose a branch first', ar: 'اختار الفرع الأول' },
   callBranch: { en: 'Call the branch', ar: 'اتصل بالفرع' },
-  watchOnYoutube: { en: 'Watch on YouTube', ar: 'شاهد على يوتيوب' },
 };
