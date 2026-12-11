@@ -1,0 +1,22 @@
+<section
+  class="section"
+  [class.dark]="tone() === 'dark'"
+  [class.gray]="tone() === 'gray'"
+  [attr.id]="program().id"
+>
+  <div class="container-x">
+    <app-section-heading [eyebrow]="program().eyebrow" [title]="lang.l(program().title)" />
+    <p class="section-lead">{{ lang.l(program().text) }}</p>
+
+    <ul class="hl">
+      @for (h of highlights(); track h.icon + $index; let i = $index) {
+        <li appReveal [revealDelay]="i * 60">
+          <span class="ic"><fa-icon [icon]="h.iconDef" /></span>
+          <span>{{ lang.l(h.text) }}</span>
+        </li>
+      }
+    </ul>
+
+    <app-photo-gallery [photos]="program().photos" [ratio]="program().ratio" [cols]="program().cols" />
+  </div>
+</section>

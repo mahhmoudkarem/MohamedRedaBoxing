@@ -20,3 +20,17 @@ export interface IconItem {
   icon: string;
   text: LocalizedText;
 }
+
+/** سكشن تدريب (أطفال · ناشئين · بنات) */
+export interface TrainingProgram {
+  id: string;
+  eyebrow: string;
+  title: LocalizedText;
+  text: LocalizedText;
+  highlights: IconItem[];
+  photos: Photo[];
+  /** نسبة أبعاد صور الجاليري */
+  ratio: string;
+  /** عدد الأعمدة في الديسكتوب */
+  cols: number;
+}

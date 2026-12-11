@@ -5,7 +5,7 @@
 }
 @media (min-width: 900px) {
   .g {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(var(--cols, 3), 1fr);
     gap: 16px;
   }
 }
@@ -28,4 +28,26 @@
 }
 .ph:hover img {
   transform: scale(1.04);
+}
+/* موبايل: لو آخر صورة لوحدها في الصف، تاخد العرض كله */
+@media (max-width: 899px) {
+  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd) {
+    grid-column: span 2;
+    aspect-ratio: 16 / 10 !important;
+  }
+  .g:not(.feature) .ph:not(.wide):last-child:nth-child(odd) img {
+    object-position: center 25%;
+  }
+}
+/* ديسكتوب: الصورة العريضة بتاخد نفس ارتفاع الصف */
+@media (min-width: 900px) {
+  .g .ph.wide {
+    aspect-ratio: auto !important;
+    min-height: 240px;
+    position: relative;
+  }
+  .g .ph.wide img {
+    position: absolute;
+    inset: 0;
+  }
 }

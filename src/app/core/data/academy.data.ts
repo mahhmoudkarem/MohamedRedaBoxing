@@ -1,7 +1,7 @@
 import aboutJson from './about.json';
 import branchesJson from './branches.json';
 import type { Branch } from '../models/Branch';
-import type { IconItem, Photo, Stat } from '../models/About';
+import type { IconItem, Photo, Stat, TrainingProgram } from '../models/About';
 
 /**
  * نقطة الدخول الوحيدة لبيانات الأكاديمية.
@@ -18,4 +18,5 @@ export const ABOUT = aboutJson as About & {
   achievements: About['achievements'] & { photos: Photo[] };
   trainees: About['trainees'] & { photos: Photo[] };
   promise: About['promise'] & { items: IconItem[] };
+  programs: TrainingProgram[];
 };

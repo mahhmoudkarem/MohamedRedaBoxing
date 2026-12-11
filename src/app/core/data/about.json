@@ -219,6 +219,14 @@
     ],
     "photos": [
       {
+        "src": "/images/photos/coaches-selfie.webp",
+        "alt": {
+          "en": "Captain Mohamed Reda Ali with the academy coaches and young trainees",
+          "ar": "كابتن محمد رضا علي مع مدربي الأكاديمية والأبطال الصغار"
+        },
+        "wide": true
+      },
+      {
         "src": "/images/photos/coaches-1.webp",
         "alt": {
           "en": "Academy coaches with a national champion",
@@ -245,9 +253,206 @@
           "en": "The academy's coaching team at the National Championship",
           "ar": "فريق مدربي الأكاديمية في بطولة الجمهورية"
         }
+      },
+      {
+        "src": "/images/photos/coaches-captain.webp",
+        "alt": {
+          "en": "Captain Mohamed Reda Ali coaching two young boxers",
+          "ar": "كابتن محمد رضا علي يتابع تدريب لاعبين ناشئين"
+        },
+        "wide": true
       }
     ]
   },
+  "programs": [
+    {
+      "id": "kids",
+      "eyebrow": "Kids Training",
+      "title": {
+        "en": "Boxing for kids: confidence comes first",
+        "ar": "ملاكمة الأطفال: الثقة بالنفس أولًا"
+      },
+      "text": {
+        "en": "Our kids’ programs turn boxing into a safe and fun way to build discipline, focus and self-confidence. Children train in age-based groups with qualified coaches who work on coordination, fitness and the basics of boxing, step by step and at a pace that suits every child.",
+        "ar": "برامج الأطفال عندنا بتحوّل الملاكمة لطريقة آمنة وممتعة لبناء الانضباط والتركيز والثقة بالنفس. الأطفال بيتدربوا في مجموعات حسب السن مع مدربين مؤهلين، بيشتغلوا على التوافق الحركي واللياقة وأساسيات الملاكمة خطوة بخطوة وبالسرعة اللي تناسب كل طفل."
+      },
+      "highlights": [
+        {
+          "icon": "child",
+          "text": {
+            "en": "Age-based groups from 5 years old",
+            "ar": "مجموعات حسب السن من 5 سنين"
+          }
+        },
+        {
+          "icon": "shield",
+          "text": {
+            "en": "Safety and protective gear in every session",
+            "ar": "أمان وأدوات حماية في كل تمرين"
+          }
+        },
+        {
+          "icon": "brain",
+          "text": {
+            "en": "Discipline, focus and self-confidence",
+            "ar": "انضباط وتركيز وثقة بالنفس"
+          }
+        }
+      ],
+      "ratio": "5 / 4",
+      "cols": 2,
+      "photos": [
+        {
+          "src": "/images/photos/kids-gloves.webp",
+          "alt": {
+            "en": "A young boy with his first boxing gloves",
+            "ar": "طفل بجوانتي الملاكمة لأول مرة"
+          }
+        },
+        {
+          "src": "/images/photos/kids-pads.webp",
+          "alt": {
+            "en": "A young boxer training on the pads",
+            "ar": "بطل صغير بيتدرب على الميتس"
+          }
+        }
+      ]
+    },
+    {
+      "id": "teens",
+      "eyebrow": "Teen & Youth Training",
+      "title": {
+        "en": "From the basics to the championship ring",
+        "ar": "من الأساسيات لحلبة البطولات"
+      },
+      "text": {
+        "en": "For juniors and teens we build real boxing skills: technique, footwork, conditioning and ring awareness. Talented athletes get a clear path to compete in national championships under the guidance of the academy’s coaches.",
+        "ar": "للناشئين والشباب بنبني مهارات ملاكمة حقيقية: التكنيك، وحركة الرجلين، واللياقة، والوعي داخل الحلبة. والموهوبين ليهم طريق واضح للمشاركة في بطولات الجمهورية تحت إشراف مدربي الأكاديمية."
+      },
+      "highlights": [
+        {
+          "icon": "users",
+          "text": {
+            "en": "Junior and teen groups (11 to 17)",
+            "ar": "مجموعات ناشئين وشباب (11 لـ 17 سنة)"
+          }
+        },
+        {
+          "icon": "hand",
+          "text": {
+            "en": "Technique, footwork and conditioning",
+            "ar": "تكنيك وحركة رجلين ولياقة"
+          }
+        },
+        {
+          "icon": "medal",
+          "text": {
+            "en": "A path to national championships",
+            "ar": "طريق لبطولات الجمهورية"
+          }
+        }
+      ],
+      "ratio": "4 / 5",
+      "cols": 3,
+      "photos": [
+        {
+          "src": "/images/photos/teens-ring.webp",
+          "alt": {
+            "en": "A young boxer at the corner of the ring",
+            "ar": "لاعب ناشئ في ركن الحلبة"
+          }
+        },
+        {
+          "src": "/images/photos/teens-bag.webp",
+          "alt": {
+            "en": "A teen boxer training on the heavy bag",
+            "ar": "لاعب بيتدرب على كيس الملاكمة"
+          }
+        },
+        {
+          "src": "/images/photos/teens-sparring.webp",
+          "alt": {
+            "en": "A teen boxer in sparring gear",
+            "ar": "لاعب ناشئ بأدوات الحماية في السبارينج"
+          }
+        },
+        {
+          "src": "/images/photos/teens-wraps.webp",
+          "alt": {
+            "en": "Wrapping hands before training",
+            "ar": "لف الأربطة قبل التمرين"
+          }
+        },
+        {
+          "src": "/images/photos/teens-guard.webp",
+          "alt": {
+            "en": "A boxer holding a tight guard",
+            "ar": "لاعب في وضع الدفاع"
+          }
+        },
+        {
+          "src": "/images/photos/teens-focus.webp",
+          "alt": {
+            "en": "A focused athlete at the heavy bag",
+            "ar": "لاعب مركّز عند كيس الملاكمة"
+          }
+        }
+      ]
+    },
+    {
+      "id": "girls",
+      "eyebrow": "Girls & Women",
+      "title": {
+        "en": "A strong space for girls and women",
+        "ar": "مساحة قوية للبنات والسيدات"
+      },
+      "text": {
+        "en": "Dedicated girls’ and women’s classes in a comfortable, respectful environment. Boxing technique, fitness and self-defence skills that build strength, confidence and a healthy lifestyle.",
+        "ar": "تمارين مخصصة للبنات والسيدات في بيئة مريحة ومحترمة. تكنيك الملاكمة واللياقة البدنية ومهارات الدفاع عن النفس اللي بتبني القوة والثقة وأسلوب حياة صحي."
+      },
+      "highlights": [
+        {
+          "icon": "female",
+          "text": {
+            "en": "Junior girls 10 to 13 · Teen girls 14 to 18",
+            "ar": "بنات 10 لـ 13 · بنات 14 لـ 18"
+          }
+        },
+        {
+          "icon": "heart",
+          "text": {
+            "en": "Women’s boxing 18+",
+            "ar": "ملاكمة السيدات 18+"
+          }
+        },
+        {
+          "icon": "shield",
+          "text": {
+            "en": "Fitness, technique and self-defence",
+            "ar": "لياقة وتكنيك ودفاع عن النفس"
+          }
+        }
+      ],
+      "ratio": "5 / 4",
+      "cols": 2,
+      "photos": [
+        {
+          "src": "/images/photos/girls-team.webp",
+          "alt": {
+            "en": "The academy’s girls training team",
+            "ar": "فريق البنات في الأكاديمية"
+          }
+        },
+        {
+          "src": "/images/photos/girls-kick.webp",
+          "alt": {
+            "en": "A girl training on the heavy bag",
+            "ar": "بنت بتتدرب على كيس الملاكمة"
+          }
+        }
+      ]
+    }
+  ],
   "achievements": {
     "eyebrow": "Our Achievements",
     "title": {
@@ -280,31 +485,10 @@
         }
       },
       {
-        "src": "/images/photos/story-malek-diaa.webp",
-        "alt": {
-          "en": "Malek Diaa – gold medal, National Championship – Al Rehab branch",
-          "ar": "مالك ضياء – ذهبية بطولة الجمهورية – فرع الرحاب"
-        }
-      },
-      {
-        "src": "/images/photos/story-ahmed-farid.webp",
-        "alt": {
-          "en": "Ahmed Farid – gold medal, National Championship – Al Rehab branch",
-          "ar": "أحمد فريد – ذهبية بطولة الجمهورية – فرع الرحاب"
-        }
-      },
-      {
         "src": "/images/photos/championship-3.webp",
         "alt": {
           "en": "Academy athletes at the National Championship",
           "ar": "لاعبو الأكاديمية في بطولة الجمهورية"
-        }
-      },
-      {
-        "src": "/images/photos/story-starting.webp",
-        "alt": {
-          "en": "A Champion's Story – Starting is the hardest part",
-          "ar": "قصة بطل – البداية هي أصعب جزء"
         }
       }
     ],

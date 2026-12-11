@@ -20,4 +20,6 @@ export class PhotoGallery {
   readonly ratio = input('4 / 5');
   /** أول صورة أكبر (بتاخد عمودين) */
   readonly featureFirst = input(false);
+  /** عدد الأعمدة في الديسكتوب (الموبايل دايمًا 2) */
+  readonly cols = input(3);
 }

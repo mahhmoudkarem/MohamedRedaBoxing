@@ -1,4 +1,4 @@
-<div class="g" [class.feature]="featureFirst()">
+<div class="g" [class.feature]="featureFirst()" [style.--cols]="cols()">
   @for (p of photos(); track p.src; let i = $index) {
     <figure class="ph" [class.wide]="p.wide" [style.aspect-ratio]="ratio()" appReveal [revealDelay]="(i % 3) * 70">
       <img [src]="p.src" [alt]="lang.l(p.alt)" loading="lazy" decoding="async" />

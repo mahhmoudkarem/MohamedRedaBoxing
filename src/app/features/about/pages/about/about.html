@@ -61,9 +61,14 @@
       <p class="section-lead">{{ lang.l(p) }}</p>
     }
     <div class="gap"></div>
-    <app-photo-gallery [photos]="a.coaches.photos" ratio="800 / 932" />
+    <app-photo-gallery [photos]="a.coaches.photos" ratio="800 / 932" [cols]="4" />
   </div>
 </section>
+
+<!-- سكاشن التدريب: أطفال · ناشئين · بنات -->
+@for (p of a.programs; track p.id; let i = $index) {
+  <app-training-section [program]="p" [tone]="i % 2 === 1 ? 'dark' : 'gray'" />
+}
 
 <!-- 7 البطولات والميداليات -->
 <section class="section dark">

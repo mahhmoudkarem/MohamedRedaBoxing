@@ -12,6 +12,7 @@ import { ParentsPromise } from '../../components/parents-promise/parents-promise
 import { JourneyCta } from '../../components/journey-cta/journey-cta';
 import { BranchesSection } from '../../components/branches-section/branches-section';
 import { SocialSection } from '../../components/social-section/social-section';
+import { TrainingSection } from '../../components/training-section/training-section';
 
 /**
  * QR: About the Academy  (/about)
@@ -21,6 +22,7 @@ import { SocialSection } from '../../components/social-section/social-section';
 @Component({
   selector: 'app-about',
   imports: [
+    TrainingSection,
     SectionHeading,
     PhotoGallery,
     Reveal,
