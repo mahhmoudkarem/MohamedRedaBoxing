@@ -11,8 +11,8 @@
       "ar": "نصنع الأبطال… ونبني الإنسان"
     },
     "founder": {
-      "en": "Led by Olympic champion Dr. Mohamed Reda Ali",
-      "ar": "بقيادة البطل الأولمبي الدكتور محمد رضا علي"
+      "en": "Led by Olympic champion Captain Mohamed Reda Ali",
+      "ar": "بقيادة البطل الأولمبي كابتن محمد رضا علي"
     },
     "badge": "Olympic Silver Medalist · Athens 2004",
     "image": "/images/photos/hero-ring.webp",
@@ -30,8 +30,8 @@
     },
     "paragraphs": [
       {
-        "en": "Since its founding in 2004, Boxing Academy has been driven by the vision of Olympic champion Dr. Mohamed Reda Ali, whose experience in boxing spans more than 35 years, to pass on the expertise of world and Olympic championships to new generations.",
-        "ar": "منذ تأسيسها عام 2004، انطلقت Boxing Academy برؤية البطل الأولمبي الدكتور محمد رضا علي، صاحب الخبرة الممتدة لأكثر من 35 عامًا في عالم الملاكمة، لنقل خبرات البطولات العالمية والأولمبية إلى الأجيال الجديدة."
+        "en": "Since its founding in 2004, Boxing Academy has been driven by the vision of Olympic champion Captain Mohamed Reda Ali, whose experience in boxing spans more than 35 years, to pass on the expertise of world and Olympic championships to new generations.",
+        "ar": "منذ تأسيسها عام 2004، انطلقت Boxing Academy برؤية البطل الأولمبي كابتن محمد رضا علي، صاحب الخبرة الممتدة لأكثر من 35 عامًا في عالم الملاكمة، لنقل خبرات البطولات العالمية والأولمبية إلى الأجيال الجديدة."
       },
       {
         "en": "We believe there is a champion inside every person, and our role is to help them discover their abilities, develop their skills and build their character, so they become more self-confident and better able to face life's challenges.",
@@ -120,8 +120,8 @@
   "founder": {
     "eyebrow": "Our Founder",
     "title": {
-      "en": "Olympic Champion Dr. Mohamed Reda Ali",
-      "ar": "البطل الأولمبي الدكتور محمد رضا علي"
+      "en": "Olympic Champion Captain Mohamed Reda Ali",
+      "ar": "البطل الأولمبي كابتن محمد رضا علي"
     },
     "text": {
       "en": "Olympic silver medalist in boxing at the Athens 2004 Games, with more than 35 years in the sport. His Olympic experience is the foundation of every training session at the academy.",
@@ -174,8 +174,8 @@
     "portrait": {
       "src": "/images/photos/founder-medal.webp",
       "alt": {
-        "en": "Dr. Mohamed Reda Ali with his Olympic silver medal – Athens 2004",
-        "ar": "الدكتور محمد رضا علي بالميدالية الأولمبية الفضية – أثينا 2004"
+        "en": "Captain Mohamed Reda Ali with his Olympic silver medal – Athens 2004",
+        "ar": "كابتن محمد رضا علي بالميدالية الأولمبية الفضية – أثينا 2004"
       }
     }
   },

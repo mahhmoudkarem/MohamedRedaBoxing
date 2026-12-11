@@ -23,9 +23,9 @@
 }
 .since {
   font-family: var(--font-ui);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.28em;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.7);
   padding-inline-start: 14px;
@@ -46,7 +46,7 @@
   border: 1px solid rgba(255, 255, 255, 0.35);
   background: rgba(0, 0, 0, 0.35);
   color: #fff;
-  font-family: 'Cairo', var(--font-ui);
+  font-family: 'Almarai', var(--font-ui);
   font-weight: 700;
   font-size: 14px;
 }

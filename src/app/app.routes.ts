@@ -23,8 +23,8 @@ export const routes: Routes = [
               ar: 'عن الأكاديمية | أكاديمية محمد رضا للملاكمة – نصنع الأبطال منذ 2004',
             },
             description: {
-              en: 'Founded in 2004 by Olympic silver medalist Dr. Mohamed Reda Ali (Athens 2004): 9 branches across Cairo, 100+ coaches, 100,000+ trainees and 500+ championship medals.',
-              ar: 'أكاديمية الملاكمة اللي أسسها البطل الأولمبي الدكتور محمد رضا علي (فضية أثينا 2004): 9 فروع، أكثر من 100 مدرب، أكثر من 100 ألف متدرب و500+ ميدالية.',
+              en: 'Founded in 2004 by Olympic silver medalist Captain Mohamed Reda Ali (Athens 2004): 9 branches across Cairo, 100+ coaches, 100,000+ trainees and 500+ championship medals.',
+              ar: 'أكاديمية الملاكمة اللي أسسها البطل الأولمبي كابتن محمد رضا علي (فضية أثينا 2004): 9 فروع، أكثر من 100 مدرب، أكثر من 100 ألف متدرب و500+ ميدالية.',
             },
           } satisfies RouteSeo,
         },
