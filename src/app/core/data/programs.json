@@ -1,0 +1,71 @@
+[
+  {
+    "path": "little-champs",
+    "name": "Little Champs",
+    "ages": { "en": "Ages 5–7", "ar": "من 5 لـ 7 سنين" },
+    "eyebrow": "Kids Program",
+    "image": "/images/photos/kids-pads.webp",
+    "imageAlt": { "en": "A young boxer training on the pads", "ar": "بطل صغير بيتدرب على الميتس" },
+    "hook": {
+      "en": "The first time your child puts on boxing gloves, what matters most to you is that they feel safe.",
+      "ar": "أول مرة طفلك يلبس الجوانتي، أهم حاجة عندك إنه يحس بالأمان."
+    },
+    "story": [
+      {
+        "en": "At **Boxing Academy**, the coach gets to know your child, introduces them to their teammates, and explains every move, then tries it with them at their own pace. If they hesitate, the coach gives them time and encourages them to try again.",
+        "ar": "في **بوكسنج أكاديمي**، الكابتن بيتعرّف على طفلك، ويعرّفه على زمايله، ويشرح له كل حركة ويجرّبها معاه على مهله. ولو اتردّد، يدّيله وقت ويشجّعه يحاول تاني."
+      },
+      {
+        "en": "Through play and movement, your child learns the boxing basics that suit their age. Over time, you will notice their confidence in a simple moment: when they try a move they were unsure about, look at you and say",
+        "ar": "من خلال اللعب والحركة، طفلك بيتعلّم أساسيات الملاكمة المناسبة لسنّه. ومع الوقت، تقدر تلاحظ ثقته بنفسه في لحظة بسيطة، لما يجرّب حركة كان متردّد فيها ويبصّ لك ويقول"
+      }
+    ],
+    "quote": { "en": "“Did you see me do it all by myself?”", "ar": "«شفتني عملتها لوحدي؟»" },
+    "offer": {
+      "eyebrow": { "en": "Annual plan · Best value", "ar": "الاشتراك السنوي · الأوفر" },
+      "period": { "en": "for the full year", "ar": "للسنة كاملة" },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": { "en": "{freeze} freeze", "ar": "{freeze} تجميد" },
+      "freezeText": {
+        "en": "Travelling or busy with family plans? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندكم سفر أو التزامات عائلية، تقدر تستخدمهم في أي وقت خلال السنة."
+      },
+      "cta": { "en": "Book the annual plan for your child", "ar": "احجز الاشتراك السنوي لطفلك" }
+    },
+    "plans": [
+      { "months": 1, "label": { "en": "1 month", "ar": "شهر" }, "price": 2200, "freeze": null },
+      { "months": 3, "label": { "en": "3 months", "ar": "٣ شهور" }, "price": 4850, "freeze": { "en": "15 days", "ar": "١٥ يوم" } },
+      { "months": 6, "label": { "en": "6 months", "ar": "٦ شهور" }, "price": 7500, "freeze": { "en": "1 month", "ar": "شهر" } },
+      { "months": 12, "label": { "en": "Full year", "ar": "سنة كاملة" }, "price": 11000, "freeze": { "en": "2 months", "ar": "شهرين" }, "best": true }
+    ],
+    "scheduleCta": { "en": "Find the schedule at your nearest branch", "ar": "اعرف مواعيد أقرب فرع" },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book the annual Little Champs plan (ages 5–7) for my child.",
+        "ar": "حابب أحجز الاشتراك السنوي لطفلي في برنامج Little Champs (من 5 لـ 7 سنين)."
+      },
+      "schedule": {
+        "en": "I'd like to know the Little Champs (ages 5–7) class schedule at this branch.",
+        "ar": "حابب أعرف مواعيد برنامج Little Champs (من 5 لـ 7 سنين) في الفرع ده."
+      },
+      "general": {
+        "en": "I'm interested in the Little Champs program (ages 5–7).",
+        "ar": "مهتم ببرنامج Little Champs للأطفال (من 5 لـ 7 سنين)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Little Champs (Ages 5–7) | Kids Boxing | Mohamed Reda Boxing Academy",
+        "ar": "Little Champs (من 5 لـ 7 سنين) | ملاكمة الأطفال | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Safe, fun boxing basics for kids aged 5–7 with patient coaches. Annual plan: 11,000 EGP (about 76 EGP per session) with 2 months freeze.",
+        "ar": "أساسيات الملاكمة للأطفال من 5 لـ 7 سنين بشكل آمن وممتع مع كباتن صبورين. الاشتراك السنوي 11,000 جنيه (حوالي 76 جنيه للحصة) مع شهرين تجميد."
+      }
+    }
+  }
+]

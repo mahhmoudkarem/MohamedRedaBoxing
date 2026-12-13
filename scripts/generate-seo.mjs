@@ -19,7 +19,11 @@ if (!siteUrl) throw new Error('siteUrl not found in site-config.ts');
 const today = new Date().toISOString().slice(0, 10);
 
 /** صفحات الـ QR (كل QR = صفحة). ضيف هنا أي برنامج جديد. */
-const pages = [{ path: '/about', priority: '1.0', freq: 'monthly' }];
+const programs = JSON.parse(read('src/app/core/data/programs.json'));
+const pages = [
+  { path: '/about', priority: '1.0', freq: 'monthly' },
+  ...programs.map((p) => ({ path: `/${p.path}`, priority: '0.9', freq: 'monthly' })),
+];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

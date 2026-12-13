@@ -1,0 +1,104 @@
+@let prog = p();
+<!-- 1 الهيرو: اسم البرنامج + السن + الجملة الأولى -->
+<section class="hero">
+  <div class="container-x hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">{{ prog.eyebrow }}</p>
+      <h1 class="name display" dir="ltr">{{ prog.name }}</h1>
+      <span class="ages">{{ lang.l(prog.ages) }}</span>
+      <p class="hook">{{ lang.l(prog.hook) }}</p>
+    </div>
+    <div class="hero-img">
+      <img [src]="prog.image" [alt]="lang.l(prog.imageAlt)" width="900" height="900" fetchpriority="high" />
+    </div>
+  </div>
+</section>
+
+<!-- 2 القصة -->
+<section class="section story">
+  <div class="container-x narrow">
+    @for (para of story(); track $index; let last = $last) {
+      <p class="para" appReveal>
+        @for (part of para; track $index) {
+          @if (part.bold) {
+            <strong>{{ part.text }}</strong>
+          } @else {
+            {{ part.text }}
+          }
+        }
+        @if (last) {
+          <span class="quote">{{ lang.l(prog.quote) }}</span>
+        }
+      </p>
+    }
+  </div>
+</section>
+
+<!-- 3 الأسعار: العرض السنوي في كارت فوق الجدول -->
+<section class="section gray" id="pricing">
+  <div class="container-x narrow">
+    <div class="offer" appReveal>
+      <p class="offer-eyebrow"><fa-icon [icon]="faStar" /> {{ lang.l(prog.offer.eyebrow) }}</p>
+
+      <p class="price">{{ money(best().price) }}</p>
+      <p class="period">{{ lang.l(prog.offer.period) }}</p>
+      <p class="per-session">
+        {{ lang.isArabic() ? 'حوالي ' + money(prog.offer.perSession) + ' للحصة' : 'About ' + money(prog.offer.perSession) + ' per session' }}
+      </p>
+
+      @if (saving() > 0) {
+        <p class="saving">
+          <fa-icon [icon]="faPiggyBank" />
+          <span>{{ fill(lang.l(prog.offer.saving), 'saving', money(saving())) }}</span>
+        </p>
+      }
+
+      @if (best().freeze; as fz) {
+        <div class="freeze">
+          <span class="fz-ic"><fa-icon [icon]="faPause" /></span>
+          <div>
+            <p class="fz-title">{{ fill(lang.l(prog.offer.freezeTitle), 'freeze', lang.l(fz)) }}</p>
+            <p class="fz-text">{{ lang.l(prog.offer.freezeText) }}</p>
+          </div>
+        </div>
+      }
+
+      <button type="button" class="btn btn-red btn-block cta" (click)="book()">
+        <fa-icon [icon]="faCalendarCheck" /> {{ lang.l(prog.offer.cta) }}
+      </button>
+    </div>
+
+    <div class="table-wrap" appReveal>
+      <table class="plans">
+        <thead>
+          <tr>
+            <th>{{ lang.isArabic() ? 'مدة الاشتراك' : 'Plan' }}</th>
+            <th class="num">{{ lang.isArabic() ? 'السعر' : 'Price' }}</th>
+            <th>{{ lang.isArabic() ? 'التجميد المتاح' : 'Freeze' }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (plan of prog.plans; track plan.months) {
+            <tr [class.best]="plan.best">
+              <td>
+                {{ lang.l(plan.label) }}
+                @if (plan.best) {
+                  <span class="tag">{{ lang.isArabic() ? 'الأوفر' : 'Best value' }}</span>
+                }
+              </td>
+              <td class="num">{{ money(plan.price) }}</td>
+              <td>{{ plan.freeze ? lang.l(plan.freeze) : '—' }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <button type="button" class="btn btn-whatsapp btn-block wa" (click)="schedule()">
+      <fa-icon [icon]="faWhatsapp" /> {{ lang.l(prog.scheduleCta) }}
+    </button>
+  </div>
+</section>
+
+<!-- 4 الفروع (زرار "أقرب فرع" بينزل هنا) -->
+<app-branches-section />

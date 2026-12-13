@@ -10,9 +10,11 @@ import { Injectable, signal } from '@angular/core';
 export class JoinService {
   readonly isOpen = signal(false);
   readonly topic = signal<string | null>(null);
+  /** رسالة افتراضية للصفحة الحالية (صفحات البرامج بتحطها) */
+  readonly defaultTopic = signal<string | null>(null);
 
   open(topic: string | null = null): void {
-    this.topic.set(topic);
+    this.topic.set(topic ?? this.defaultTopic());
     this.isOpen.set(true);
   }
 

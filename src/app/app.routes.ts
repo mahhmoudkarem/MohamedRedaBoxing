@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { RouteSeo } from './core/services/LanguageService/language-service';
+import { QR_PROGRAMS } from './core/data/programs.data';
 
 /**
  * كل QR كود = Route منفصل.
@@ -30,6 +31,12 @@ export const routes: Routes = [
         },
         loadComponent: () => import('./features/about/pages/about/about').then((m) => m.About),
       },
+      // صفحات البرامج (من core/data/programs.json)
+      ...QR_PROGRAMS.map((p) => ({
+        path: p.path,
+        data: { programPath: p.path, seo: { title: p.seo.title, description: p.seo.description } satisfies RouteSeo },
+        loadComponent: () => import('./features/programs/pages/program/program').then((m) => m.Program),
+      })),
       // أي لينك تاني (زي اللينكات القديمة) => About
       { path: '**', redirectTo: 'about' },
     ],
