@@ -2,10 +2,16 @@
   {
     "path": "little-champs",
     "name": "Little Champs",
-    "ages": { "en": "Ages 5–7", "ar": "من 5 لـ 7 سنين" },
+    "ages": {
+      "en": "Ages 5–7",
+      "ar": "من 5 لـ 7 سنين"
+    },
     "eyebrow": "Kids Program",
     "image": "/images/photos/kids-pads.webp",
-    "imageAlt": { "en": "A young boxer training on the pads", "ar": "بطل صغير بيتدرب على الميتس" },
+    "imageAlt": {
+      "en": "A young boxer training on the pads",
+      "ar": "بطل صغير بيتدرب على الميتس"
+    },
     "hook": {
       "en": "The first time your child puts on boxing gloves, what matters most to you is that they feel safe.",
       "ar": "أول مرة طفلك يلبس الجوانتي، أهم حاجة عندك إنه يحس بالأمان."
@@ -13,36 +19,96 @@
     "story": [
       {
         "en": "At **MR Boxing Academy**, the coach gets to know your child, introduces them to their teammates, and explains every move, then tries it with them at their own pace. If they hesitate, the coach gives them time and encourages them to try again.",
-        "ar": "في **محمد رضا بوكسنج أكاديمي**، الكابتن بيتعرّف على طفلك، ويعرّفه على زمايله، ويشرح له كل حركة ويجرّبها معاه على مهله. ولو اتردّد، يدّيله وقت ويشجّعه يحاول تاني."
+        "ar": "في **MR Boxing Academy**، الكابتن بيتعرّف على طفلك، ويعرّفه على زمايله، ويشرح له كل حركة ويجرّبها معاه على مهله. ولو اتردّد، يدّيله وقت ويشجّعه يحاول تاني."
       },
       {
         "en": "Through play and movement, your child learns the boxing basics that suit their age. Over time, you will notice their confidence in a simple moment: when they try a move they were unsure about, look at you and say",
         "ar": "من خلال اللعب والحركة، طفلك بيتعلّم أساسيات الملاكمة المناسبة لسنّه. ومع الوقت، تقدر تلاحظ ثقته بنفسه في لحظة بسيطة، لما يجرّب حركة كان متردّد فيها ويبصّ لك ويقول"
       }
     ],
-    "quote": { "en": "“Did you see me do it all by myself?”", "ar": "«شفتني عملتها لوحدي؟»" },
+    "quote": {
+      "en": "“Did you see me do it all by myself?”",
+      "ar": "«شفتني عملتها لوحدي؟»"
+    },
     "offer": {
-      "eyebrow": { "en": "Annual plan · Best value", "ar": "الاشتراك السنوي · الأوفر" },
-      "period": { "en": "for the full year", "ar": "للسنة كاملة" },
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
       "perSession": 76,
       "saving": {
         "en": "You save {saving} compared with renewing monthly for a year.",
         "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
       },
-      "freezeTitle": { "en": "{freeze} freeze", "ar": "{freeze} تجميد" },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
       "freezeText": {
         "en": "Travelling or busy with family plans? Pause the membership and use your freeze any time during the year.",
         "ar": "ولو عندكم سفر أو التزامات عائلية، تقدر تستخدمهم في أي وقت خلال السنة."
       },
-      "cta": { "en": "Book the annual plan for your child", "ar": "احجز الاشتراك السنوي لطفلك" }
+      "cta": {
+        "en": "Book the annual plan for your child",
+        "ar": "احجز الاشتراك السنوي لطفلك"
+      }
     },
     "plans": [
-      { "months": 1, "label": { "en": "1 month", "ar": "شهر" }, "price": 2200, "freeze": null },
-      { "months": 3, "label": { "en": "3 months", "ar": "٣ شهور" }, "price": 4850, "freeze": { "en": "15 days", "ar": "١٥ يوم" } },
-      { "months": 6, "label": { "en": "6 months", "ar": "٦ شهور" }, "price": 7500, "freeze": { "en": "1 month", "ar": "شهر" } },
-      { "months": 12, "label": { "en": "Full year", "ar": "سنة كاملة" }, "price": 11000, "freeze": { "en": "2 months", "ar": "شهرين" }, "best": true }
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
     ],
-    "scheduleCta": { "en": "Find the schedule at your nearest branch", "ar": "اعرف مواعيد أقرب فرع" },
+    "scheduleCta": {
+      "en": "Find the schedule at your nearest branch",
+      "ar": "اعرف مواعيد أقرب فرع"
+    },
     "whatsapp": {
       "book": {
         "en": "I'd like to book the annual Little Champs plan (ages 5–7) for my child.",
@@ -65,6 +131,1306 @@
       "description": {
         "en": "Safe, fun boxing basics for kids aged 5–7 with patient coaches. Annual plan: 11,000 EGP (about 76 EGP per session) with 2 months freeze.",
         "ar": "أساسيات الملاكمة للأطفال من 5 لـ 7 سنين بشكل آمن وممتع مع كباتن صبورين. الاشتراك السنوي 11,000 جنيه (حوالي 76 جنيه للحصة) مع شهرين تجميد."
+      }
+    },
+    "imagePosition": "center 30%"
+  },
+  {
+    "path": "boxing-cubs",
+    "name": "Boxing Cubs",
+    "ages": {
+      "en": "Ages 8–10",
+      "ar": "من 8 لـ 10 سنين"
+    },
+    "eyebrow": "Kids Program",
+    "image": "/images/photos/coaches-selfie.webp",
+    "imagePosition": "30% center",
+    "imageAlt": {
+      "en": "Young boxers with their coaches at the academy",
+      "ar": "أبطال صغيرين مع الكباتن في الأكاديمية"
+    },
+    "hook": {
+      "en": "When you ask your child “What did you learn today?” and they jump up to show you, you’ll know what makes them excited to go back to training.",
+      "ar": "لما تسأل طفلك «اتعلّمت إيه النهارده؟» وتلاقيه قام يورّيهالك، هتعرف إيه اللي حمّسه يرجع التمرين."
+    },
+    "story": [
+      {
+        "en": "In **Boxing Cubs**, your child learns a skill they can understand and see themselves improve in. The coach breaks each move into small steps. First they remember the order, then they try to link the steps together. And when something gets hard, they know which part they need to try again.",
+        "ar": "في **Boxing Cubs**، طفلك بيتعلّم مهارة يقدر يفهمها ويلاحظ تقدّمه فيها. الكابتن يقسّم الحركة لخطوات صغيرة. في الأول يفتكر ترتيبها، وبعد كده يجرّب يربط الخطوات ببعض. ولما حاجة تصعب عليه، يعرف إيه الجزء اللي محتاج يحاول فيه تاني."
+      },
+      {
+        "en": "Let them help choose the sport. If they love how a boxer moves on their feet and the speed of the hands, they can choose boxing. If they’re excited to learn kicks and link them with their hands, they can choose kickboxing. In the group, they get used to listening to instructions, waiting their turn and respecting their teammate’s space.",
+        "ar": "خلّيه يشاركك اختيار الرياضة. لو بيحب حركة الملاكم على رجليه وسرعة إيديه، يقدر يختار البوكسينج. ولو متحمّس يتعلّم الركلات ويربطها بحركة إيديه، يقدر يختار الكيك بوكسينج. وفي المجموعة، بيتعوّد يسمع التعليمات، ويستنى دوره، ويحترم مساحة زميله."
+      },
+      {
+        "en": "After training, try asking “Which move got easier for you today?” Their answer will let you share the joy of something they achieved through their own effort.",
+        "ar": "بعد التمرين، جرّب تسأله «إيه الحركة اللي بقت أسهل عليك النهارده؟» إجابته هتخليك تشاركه فرحة حاجة حققها بمجهوده."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose the sport together",
+        "ar": "اختاروا الرياضة سوا"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or busy with family plans? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندكم سفر أو التزامات عائلية، تقدروا تستخدموهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose your child’s group",
+        "ar": "اختار مجموعة طفلك"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about Boxing Cubs prices & schedule",
+      "ar": "اعرف سعر ومواعيد Boxing Cubs"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Boxing Cubs (Ages 8–10) · Sport: {sport}.",
+        "ar": "حابب أحجز في Boxing Cubs (من 8 لـ 10 سنين) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Boxing Cubs (Ages 8–10) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Boxing Cubs (من 8 لـ 10 سنين) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Boxing Cubs (Ages 8–10).",
+        "ar": "مهتم ببرنامج Boxing Cubs (من 8 لـ 10 سنين)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Boxing Cubs (Ages 8–10) | Mohamed Reda Boxing Academy",
+        "ar": "Boxing Cubs (من 8 لـ 10 سنين) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for kids aged 8–10: small steps, clear progress, and group values. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للأطفال من 8 لـ 10 سنين: خطوات صغيرة وتقدّم واضح وروح الفريق. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "junior-boxing",
+    "name": "Junior Boxing",
+    "ages": {
+      "en": "Ages 11–13",
+      "ar": "من 11 لـ 13 سنة"
+    },
+    "eyebrow": "Junior Program",
+    "image": "/images/photos/championship-2.webp",
+    "imagePosition": "center 25%",
+    "imageAlt": {
+      "en": "Junior champions with Captain Mohamed Reda Ali",
+      "ar": "أبطال ناشئين مع كابتن محمد رضا علي"
+    },
+    "hook": {
+      "en": "At this age, it matters to your son or daughter when you ask “What would you like to learn?” and take their answer seriously.",
+      "ar": "في السن ده، بيفرق مع ابنك أو بنتك إنك تسألهم «إنت حابب تتعلّم إيه؟» وتاخد إجابتهم بجدّية."
+    },
+    "story": [
+      {
+        "en": "In **Junior Boxing**, trainees can choose boxing if they want to learn punches, slips and footwork, or kickboxing if what draws them is coordinating punches and kicks. If it’s their first time, the coach starts with the basics and explains what they are training for.",
+        "ar": "في **Junior Boxing**، المتدرّب يقدر يختار البوكسينج لو حابب يتعلّم اللكمات والتفادي وحركة القدمين، أو الكيك بوكسينج لو اللي شدّه هو التنسيق بين اللكمات والركلات. ولو دي أول تجربة ليه، الكابتن يبدأ معاه من الأساسيات ويوضّح له هو بيتمرّن على إيه."
+      },
+      {
+        "en": "Every session has details they can use to judge their own progress. Did they keep their balance? Did they remember the order of the moves? Could they apply the coach’s note on the second try? When they notice the difference themselves, their trust in their own effort grows.",
+        "ar": "في كل تدريب فيه تفاصيل يقدر يحكم بيها على تقدّمه. هل حافظ على توازنه؟ هل افتكر ترتيب الحركات؟ هل قدر يطبّق ملاحظة الكابتن في المحاولة التانية؟ لما يلاحظ الفرق بنفسه، ثقته في مجهوده بتزيد."
+      },
+      {
+        "en": "For parents, it’s a chance to give your son or daughter room to choose a goal and own it. Choose a time that fits school together, and leave them the joy of telling you about the thing they finally managed to do.",
+        "ar": "ولوليّ الأمر، دي فرصة تدي ابنك أو بنتك مساحة يختاروا هدف ويتحمّلوا مسؤوليته. شاركهم اختيار ميعاد يناسب المدرسة، وسيب لهم متعة إنهم يحكوا لك عن الحاجة اللي أخيرًا عرفوا يعملوها."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose the sport",
+        "ar": "اختاروا الرياضة"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or busy with family plans? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندكم سفر أو التزامات عائلية، تقدروا تستخدموهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose a Junior Boxing group",
+        "ar": "اختار مجموعة Junior Boxing"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about the right group for age & level",
+      "ar": "اسأل عن المجموعة المناسبة للسن والمستوى"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Junior Boxing (Ages 11–13) · Sport: {sport}.",
+        "ar": "حابب أحجز في Junior Boxing (من 11 لـ 13 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Junior Boxing (Ages 11–13) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Junior Boxing (من 11 لـ 13 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Junior Boxing (Ages 11–13).",
+        "ar": "مهتم ببرنامج Junior Boxing (من 11 لـ 13 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Junior Boxing (Ages 11–13) | Mohamed Reda Boxing Academy",
+        "ar": "Junior Boxing (من 11 لـ 13 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for ages 11–13, from the basics, with clear progress in every session. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج من 11 لـ 13 سنة، من الأساسيات، مع تقدّم واضح في كل تمرين. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "teen-boxing",
+    "name": "Teen Boxing",
+    "ages": {
+      "en": "Ages 14–17",
+      "ar": "من 14 لـ 17 سنة"
+    },
+    "eyebrow": "Teen Program",
+    "image": "/images/photos/teens-ring.webp",
+    "imagePosition": "center 30%",
+    "imageAlt": {
+      "en": "A teen boxer at the corner of the ring",
+      "ar": "لاعب ناشئ في ركن الحلبة"
+    },
+    "hook": {
+      "en": "If you’re going to set aside time in your week for training alongside your studies, which skill would you love to master?",
+      "ar": "لو هتخصّص وقت من أسبوعك للتمرين جنب الدراسة، إيه المهارة اللي نفسك تتقنها؟"
+    },
+    "story": [
+      {
+        "en": "Maybe you want to build your fitness, learn a sport whose championships you follow, or find time to focus on something you love. In **Teen Boxing**, you start from your goal and choose your sport yourself.",
+        "ar": "ممكن تكون عايز تزود لياقتك، أو تتعلّم رياضة بتتابع بطولاتها، أو تلاقي وقت تركّز فيه في حاجة بتحبها. في **Teen Boxing**، تقدر تبدأ من هدفك وتختار رياضتك بنفسك."
+      },
+      {
+        "en": "In boxing you’ll work on punch accuracy, timing and footwork. In kickboxing you’ll also learn to link punches with kicks and keep your balance on the move. With training, you’ll see your progress in clear details, like pacing your effort to the end of the round or applying the coach’s correction on the next try.",
+        "ar": "في البوكسينج هتشتغل على دقّة اللكمات والتوقيت وحركة القدمين. وفي الكيك بوكسينج هتتعلّم كمان تربط اللكمات بالركلات وتحافظ على توازنك وإنت بتتحرّك. ومع التدريب، تقدر تلاحظ تقدّمك في تفاصيل واضحة، زي إنك توزّع مجهودك لآخر الجولة أو تطبّق تعديل الكابتن في المحاولة اللي بعدها."
+      },
+      {
+        "en": "If competing is part of your ambition, ask the coach “Which skills do I need to develop before I think about a championship?” And if your goal is fitness, choose with your parents a time you can keep even in a busy school week.",
+        "ar": "لو المنافسة ضمن طموحك، اسأل الكابتن «إيه المهارات اللي محتاج أطوّرها قبل ما أفكّر في بطولة؟» ولو هدفك اللياقة، اختار مع أهلك الميعاد اللي تقدر تحافظ عليه حتى في أسبوع دراسي مزدحم."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختار رياضتك"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or a busy stretch at school or work? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندك سفر أو فترة مزحومة في الدراسة أو الشغل، تقدر تستخدمهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose your training time",
+        "ar": "اختار ميعاد تمرينك"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about Teen Boxing membership",
+      "ar": "اعرف تفاصيل اشتراك Teen Boxing"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Teen Boxing (Ages 14–17) · Sport: {sport}.",
+        "ar": "حابب أحجز في Teen Boxing (من 14 لـ 17 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Teen Boxing (Ages 14–17) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Teen Boxing (من 14 لـ 17 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Teen Boxing (Ages 14–17).",
+        "ar": "مهتم ببرنامج Teen Boxing (من 14 لـ 17 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Teen Boxing (Ages 14–17) | Mohamed Reda Boxing Academy",
+        "ar": "Teen Boxing (من 14 لـ 17 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for teens aged 14–17: accuracy, timing, footwork and a path to competition. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للشباب من 14 لـ 17 سنة: دقة وتوقيت وحركة قدمين وطريق للمنافسة. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "adult-boxing",
+    "name": "Adult Boxing",
+    "ages": {
+      "en": "Ages 18–34",
+      "ar": "من 18 لـ 34 سنة"
+    },
+    "eyebrow": "Adults Program",
+    "image": "/images/photos/teens-focus.webp",
+    "imagePosition": "center 30%",
+    "imageAlt": {
+      "en": "A focused athlete at the heavy bag",
+      "ar": "لاعب مركّز عند كيس الملاكمة"
+    },
+    "hook": {
+      "en": "After a day of work or university, which workout will you actually look forward to?",
+      "ar": "بعد يوم شغل أو جامعة، إيه التمرين اللي هتبقى مستنّي تروح له؟"
+    },
+    "story": [
+      {
+        "en": "If you get excited about sport and then drop off after a while, learning a skill you love gives you something to come back for. In **Adult Boxing**, you walk in with a goal you can work on, whether it’s your first time in gloves or you have experience and want to get back to it.",
+        "ar": "لو بتتحمّس للرياضة وبعد فترة بتنقطع، تعلّم مهارة بتحبها بيدّيك حاجة ترجع علشانها. في **Adult Boxing**، بتدخل التمرين بهدف تقدر تشتغل عليه، سواء دي أول مرة تلبس جوانتي أو عندك خبرة وعايز ترجع لها."
+      },
+      {
+        "en": "Choose boxing if you enjoy focusing on footwork and the timing of every punch. Choose kickboxing if you like mixing punches and kicks and coordinating hands and feet. Tell the coach what you’re there for, so you know from the start which skills serve your goal.",
+        "ar": "اختار البوكسينج لو بتستمتع بالتركيز في حركة القدمين وتوقيت كل لكمة. واختار الكيك بوكسينج لو بتحب التنويع بين اللكم والركل والتنسيق بين الإيدين والرجلين. قول للكابتن إيه اللي جاي علشانه، علشان تعرف من البداية إيه المهارات اللي تخدم هدفك."
+      },
+      {
+        "en": "Over time, you can measure your progress by something personal: a round you finished at a better pace, or a move that was hard and now feels natural. Start by choosing a branch near home or work and a time that truly fits your week.",
+        "ar": "ومع الوقت، تقدر تقيس تقدّمك بحاجة تخصّك إنت. جولة قدرت تكمّلها بإيقاع أحسن، أو حركة كانت صعبة وبقت طبيعية. ابدأ باختيار فرع قريب من البيت أو الشغل وميعاد يناسب أسبوعك فعلًا."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختار رياضتك"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or a busy stretch at school or work? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندك سفر أو فترة مزحومة في الدراسة أو الشغل، تقدر تستخدمهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose your branch & time",
+        "ar": "اختار فرعك وميعادك"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about prices & available times",
+      "ar": "اعرف سعر الاشتراك والمواعيد المتاحة"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Adult Boxing (Ages 18–34) · Sport: {sport}.",
+        "ar": "حابب أحجز في Adult Boxing (من 18 لـ 34 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Adult Boxing (Ages 18–34) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Adult Boxing (من 18 لـ 34 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Adult Boxing (Ages 18–34).",
+        "ar": "مهتم ببرنامج Adult Boxing (من 18 لـ 34 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Adult Boxing (Ages 18–34) | Mohamed Reda Boxing Academy",
+        "ar": "Adult Boxing (من 18 لـ 34 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for adults aged 18–34, beginners or returning, with a clear goal. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للكبار من 18 لـ 34 سنة، مبتدئين أو راجعين، بهدف واضح. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "masters-boxing",
+    "name": "Masters Boxing",
+    "ages": {
+      "en": "Ages 35–55",
+      "ar": "من 35 لـ 55 سنة"
+    },
+    "eyebrow": "Masters Program",
+    "image": "/images/photos/coaches-captain.webp",
+    "imagePosition": "72% center",
+    "imageAlt": {
+      "en": "Captain Mohamed Reda Ali coaching",
+      "ar": "كابتن محمد رضا علي أثناء التدريب"
+    },
+    "hook": {
+      "en": "Maybe you trained years ago and miss it, or maybe this is the first time you’re thinking of learning boxing. Either way, you start from your level today.",
+      "ar": "يمكن لعبت زمان ووحشك التمرين، ويمكن دي أول مرة تفكّر تتعلّم الملاكمة. في الحالتين، البداية من مستواك النهارده."
+    },
+    "story": [
+      {
+        "en": "In **Masters Boxing**, talk to the coach about your experience and your goal. You may need to get back to a regular sports routine, be curious to learn a skill you’ve been putting off, or want to develop technique you learned before.",
+        "ar": "في **Masters Boxing**، اتكلّم مع الكابتن عن خبرتك وهدفك. ممكن تكون محتاج ترجع لروتين رياضي منتظم، أو عندك فضول تتعلّم مهارة كنت مأجّلها، أو حابب تطوّر التكنيك اللي اتعلّمته قبل كده."
+      },
+      {
+        "en": "In boxing, you can focus on stance, balance, footwork and hand–eye coordination. In kickboxing, you add kicks and learn to link them with your upper-body movement. The sport is your choice based on what you enjoy, and the group starts from your current experience.",
+        "ar": "في البوكسينج، تقدر تركّز على الوقفة والتوازن وحركة القدمين والتنسيق بين العين والإيد. وفي الكيك بوكسينج، بتضيف الركلات وبتتعلّم تربطها بحركة الجزء العلوي من جسمك. اختيار الرياضة يرجع للي تستمتع بممارسته، واختيار المجموعة يبدأ من خبرتك الحالية."
+      },
+      {
+        "en": "Before you book, ask about the session format and the group’s pace at your nearest branch. Knowing the details and choosing a time that fits your commitments helps you make a decision you can stick with.",
+        "ar": "قبل ما تحجز، اسأل عن شكل التمرين وإيقاع المجموعة في الفرع الأقرب ليك. معرفة التفاصيل واختيار ميعاد مناسب لالتزاماتك بيساعدوك تاخد قرار تقدر تستمر عليه."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختار رياضتك"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or a busy stretch at school or work? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندك سفر أو فترة مزحومة في الدراسة أو الشغل، تقدر تستخدمهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose a Masters Boxing group",
+        "ar": "اختار مجموعة Masters Boxing"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Talk to us about the best start for you",
+      "ar": "اتكلّم معانا عن أنسب بداية ليك"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Masters Boxing (Ages 35–55) · Sport: {sport}.",
+        "ar": "حابب أحجز في Masters Boxing (من 35 لـ 55 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Masters Boxing (Ages 35–55) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Masters Boxing (من 35 لـ 55 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Masters Boxing (Ages 35–55).",
+        "ar": "مهتم ببرنامج Masters Boxing (من 35 لـ 55 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Masters Boxing (Ages 35–55) | Mohamed Reda Boxing Academy",
+        "ar": "Masters Boxing (من 35 لـ 55 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for ages 35–55, starting from your level today. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج من 35 لـ 55 سنة، والبداية من مستواك النهارده. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "junior-girls-boxing",
+    "name": "Junior Girls' Boxing",
+    "ages": {
+      "en": "Ages 10–13",
+      "ar": "من 10 لـ 13 سنة"
+    },
+    "eyebrow": "Girls Program",
+    "image": "/images/photos/girls-kick.webp",
+    "imagePosition": "center 30%",
+    "imageAlt": {
+      "en": "A girl training on the heavy bag",
+      "ar": "بنت بتتدرب على كيس الملاكمة"
+    },
+    "hook": {
+      "en": "When your daughter says “I want to try,” let her feel she has a voice in the choice from day one.",
+      "ar": "لما بنتك تقول «نفسي أجرّب»، خلّيها تحسّ إن ليها صوت في الاختيار من أول يوم."
+    },
+    "story": [
+      {
+        "en": "She may be excited about the sport and shy to start in front of new people at the same time. In **Junior Girls' Boxing**, she meets the coach and girls her age. She watches the move, asks about it and tries it step by step. And every time she does something with less help, she has a reason to be proud of herself.",
+        "ar": "ممكن تكون متحمّسة للرياضة، وفي نفس الوقت مكسوفة تبدأ قدّام ناس جديدة. في **Junior Girls' Boxing**، بتتعرّف على الكابتن وبنات من مرحلتها العمرية. تشوف الحركة، وتسأل عنها، وتجرّبها خطوة بخطوة. وكل مرة تعمل حاجة بمساعدة أقل، بيبقى عندها سبب تفتخر بنفسها."
+      },
+      {
+        "en": "While you choose, ask her “Which move would you most love to learn?” If the gloves and the way boxers move on their feet caught her eye, she can choose boxing. If she’s excited to learn kicks and link them with her hands, she can choose kickboxing.",
+        "ar": "وأنتوا بتختاروا، اسألها «إيه أكتر حركة نفسك تتعلّميها؟» لو شدّها الجوانتي وحركة الملاكمات على رجليهم، تقدر تختار بوكسينج. ولو متحمّسة تتعلّم الركلات وتربطها بحركة إيديها، تقدر تختار كيك بوكسينج."
+      },
+      {
+        "en": "And to your daughter: you have the right to know who you’ll train with and what happens on the first day. Send your questions with mum or dad, and choose together the time that suits you.",
+        "ar": "ولبنتك، من حقّك تعرفي هتتمرّني مع مين، وإيه اللي هيحصل أول يوم. ابعتي أسئلتك مع ماما أو بابا، واختاروا سوا الميعاد اللي يريحكم."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose the sport together",
+        "ar": "اختاروا الرياضة سوا"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or busy with family plans? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندكم سفر أو التزامات عائلية، تقدروا تستخدموهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose a girls' group time",
+        "ar": "اختاروا ميعاد مجموعة البنات"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about the first session & price",
+      "ar": "اسألوا عن أول تمرين وسعر الاشتراك"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Junior Girls' Boxing (Ages 10–13) · Sport: {sport}.",
+        "ar": "حابب أحجز في Junior Girls' Boxing (من 10 لـ 13 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Junior Girls' Boxing (Ages 10–13) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Junior Girls' Boxing (من 10 لـ 13 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Junior Girls' Boxing (Ages 10–13).",
+        "ar": "مهتم ببرنامج Junior Girls' Boxing (من 10 لـ 13 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Junior Girls' Boxing (Ages 10–13) | Mohamed Reda Boxing Academy",
+        "ar": "Junior Girls' Boxing (من 10 لـ 13 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for girls aged 10–13 in a girls-only group, step by step. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للبنات من 10 لـ 13 سنة في مجموعة بنات، خطوة بخطوة. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "teen-girls-boxing",
+    "name": "Teen Girls' Boxing",
+    "ages": {
+      "en": "Ages 14–18",
+      "ar": "من 14 لـ 18 سنة"
+    },
+    "eyebrow": "Girls Program",
+    "image": "/images/photos/girls-team.webp",
+    "imagePosition": "center 35%",
+    "imageAlt": {
+      "en": "The academy's girls training team",
+      "ar": "فريق البنات في الأكاديمية"
+    },
+    "hook": {
+      "en": "This is your sport. What are you most excited to learn the moment you put on the gloves?",
+      "ar": "الرياضة دي إنتِ اللي هتلعبيها. إيه اللي متحمّسة تتعلّميه أول ما تلبسي الجوانتي؟"
+    },
+    "story": [
+      {
+        "en": "Maybe you watched boxing and loved its speed and focus, or kickboxing caught your eye because a single move needs balance and coordination between hands and feet. In **Teen Girls' Boxing**, you choose your sport and train among girls your age.",
+        "ar": "يمكن شوفتي ملاكمة وعجبتك سرعتها وتركيزها، أو شدّك في الكيك بوكسينج إن الحركة الواحدة محتاجة توازن وتنسيق بين إيديكي ورجليكي. في **Teen Girls' Boxing**، إنتِ بتختاري رياضتك وبتتدرّبي وسط بنات من مرحلتك العمرية."
+      },
+      {
+        "en": "If you choose boxing, you’ll work on stance, punches, slips and the rhythm of the round. If you choose kickboxing, you’ll also learn kicks and how to link moves together. With training, you’ll be able to tell for yourself what improved and what you want to give more time.",
+        "ar": "لو اخترتي البوكسينج، هتشتغلي على الوقفة واللكمات والتفادي وإيقاع الجولة. ولو اخترتي الكيك بوكسينج، هتتعلّمي كمان الركلات وإزاي تربطي الحركات ببعض. ومع التمرين، هتعرفي تميّزي بنفسك إيه اللي اتحسّن وإيه اللي حابة تدّيله وقت أكتر."
+      },
+      {
+        "en": "Whether your goal is fitness, competition, or simply trying something new, talk to the coach about what matters to you. And choose a time that fits your studies, so you give yourself the chance to learn and enjoy it.",
+        "ar": "لو هدفك اللياقة، أو طموحك المنافسة، أو ببساطة نفسك تجربي حاجة جديدة، اتكلّمي مع الكابتن عن اللي يهمّك. واختاري ميعاد يناسب دراستك، علشان تقدري تدي نفسك فرصة تتعلّمي وتستمتعي."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختاري رياضتك"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or a busy stretch? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندِك سفر أو فترة مزحومة، تقدري تستخدميهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Choose a Teen Girls' Boxing group",
+        "ar": "اختاري مجموعة Teen Girls' Boxing"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about times & membership",
+      "ar": "اسألي عن المواعيد والاشتراك"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Teen Girls' Boxing (Ages 14–18) · Sport: {sport}.",
+        "ar": "حابب أحجز في Teen Girls' Boxing (من 14 لـ 18 سنة) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Teen Girls' Boxing (Ages 14–18) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Teen Girls' Boxing (من 14 لـ 18 سنة) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Teen Girls' Boxing (Ages 14–18).",
+        "ar": "مهتم ببرنامج Teen Girls' Boxing (من 14 لـ 18 سنة)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Teen Girls' Boxing (Ages 14–18) | Mohamed Reda Boxing Academy",
+        "ar": "Teen Girls' Boxing (من 14 لـ 18 سنة) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for girls aged 14–18, training among girls your age. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للبنات من 14 لـ 18 سنة وسط بنات من نفس المرحلة. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "womens-boxing",
+    "name": "Women's Boxing",
+    "ages": {
+      "en": "Ages 18+",
+      "ar": "من 18 سنة وطالع"
+    },
+    "eyebrow": "Women's Program",
+    "image": "/images/photos/girls-team.webp",
+    "imagePosition": "center 20%",
+    "imageAlt": {
+      "en": "Women's boxing group at the academy",
+      "ar": "مجموعة السيدات في الأكاديمية"
+    },
+    "hook": {
+      "en": "If you’re going to set aside time for yourself during the week, choose a workout you truly love.",
+      "ar": "لو هتخصّصي وقت لنفسك وسط الأسبوع، اختاري تمرين تحبّيه فعلًا."
+    },
+    "story": [
+      {
+        "en": "In **Women's Boxing**, you train in a women's group and choose the sport that suits your interest. If you love focusing on the precision of every move and the timing of every punch, choose boxing. If you love a varied workout that combines punches and kicks, choose kickboxing.",
+        "ar": "في **Women's Boxing**، بتتمرّني وسط مجموعة سيدات وبتختاري الرياضة اللي تناسب اهتمامك. لو بتحبّي التركيز في دقّة كل حركة وتوقيت كل لكمة، اختاري البوكسينج. ولو بتحبّي تمرين متنوّع يجمع اللكمات والركلات، اختاري الكيك بوكسينج."
+      },
+      {
+        "en": "If it’s your first time, you start with stance, balance and understanding the rhythm of the session. If you’re coming back after a break, you can tell the coach what you learned before and what you want to develop now. Over time, you may notice you remember the order of moves easily, or finish the round while staying focused.",
+        "ar": "لو دي أول مرة، البداية من الوقفة والتوازن وفهم إيقاع التمرين. ولو راجعة بعد انقطاع، تقدري توضّحي للكابتن إيه اللي اتعلّمتيه قبل كده وإيه اللي حابة تطوّريه دلوقتي. ومع الوقت، ممكن تلاحظي إنك بقيتي تفتكري ترتيب الحركات بسهولة، أو تكمّلي الجولة وإنتِ محافظة على تركيزك."
+      },
+      {
+        "en": "Your training time has to fit your day so you can keep it up. Check the women's group at your nearest branch, and ask about times and the first session before booking.",
+        "ar": "وقت التمرين لازم يناسب يومك علشان تقدري تحافظي عليه. شوفي مجموعة السيدات في الفرع الأقرب ليكي، واسألي عن المواعيد وتفاصيل أول تمرين قبل الحجز."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختاري رياضتك"
+      },
+      "options": [
+        {
+          "en": "Boxing",
+          "ar": "بوكسينج"
+        },
+        {
+          "en": "Kickboxing",
+          "ar": "كيك بوكسينج"
+        }
+      ]
+    },
+    "offer": {
+      "eyebrow": {
+        "en": "Annual plan · Best value",
+        "ar": "الاشتراك السنوي · الأوفر"
+      },
+      "period": {
+        "en": "for the full year",
+        "ar": "للسنة كاملة"
+      },
+      "perSession": 76,
+      "saving": {
+        "en": "You save {saving} compared with renewing monthly for a year.",
+        "ar": "بتوفّر {saving} مقارنة بالتجديد الشهري لمدة سنة."
+      },
+      "freezeTitle": {
+        "en": "{freeze} freeze",
+        "ar": "{freeze} تجميد"
+      },
+      "freezeText": {
+        "en": "Travelling or a busy stretch? Pause the membership and use your freeze any time during the year.",
+        "ar": "ولو عندِك سفر أو فترة مزحومة، تقدري تستخدميهم في أي وقت خلال السنة."
+      },
+      "cta": {
+        "en": "Book your place in the women's group",
+        "ar": "احجزي مكانك في مجموعة السيدات"
+      }
+    },
+    "plans": [
+      {
+        "months": 1,
+        "label": {
+          "en": "1 month",
+          "ar": "شهر"
+        },
+        "price": 2200,
+        "freeze": null
+      },
+      {
+        "months": 3,
+        "label": {
+          "en": "3 months",
+          "ar": "٣ شهور"
+        },
+        "price": 4850,
+        "freeze": {
+          "en": "15 days",
+          "ar": "١٥ يوم"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "٦ شهور"
+        },
+        "price": 7500,
+        "freeze": {
+          "en": "1 month",
+          "ar": "شهر"
+        }
+      },
+      {
+        "months": 12,
+        "label": {
+          "en": "Full year",
+          "ar": "سنة كاملة"
+        },
+        "price": 11000,
+        "freeze": {
+          "en": "2 months",
+          "ar": "شهرين"
+        },
+        "best": true
+      }
+    ],
+    "scheduleCta": {
+      "en": "Ask about price & times of the nearest group",
+      "ar": "اعرفي سعر ومواعيد أقرب مجموعة"
+    },
+    "whatsapp": {
+      "book": {
+        "en": "I'd like to book Women's Boxing (Ages 18+) · Sport: {sport}.",
+        "ar": "حابب أحجز في Women's Boxing (من 18 سنة وطالع) · الرياضة: {sport}."
+      },
+      "schedule": {
+        "en": "I'd like to know the price and schedule of Women's Boxing (Ages 18+) · Sport: {sport}.",
+        "ar": "حابب أعرف سعر ومواعيد Women's Boxing (من 18 سنة وطالع) · الرياضة: {sport}."
+      },
+      "general": {
+        "en": "I'm interested in Women's Boxing (Ages 18+).",
+        "ar": "مهتم ببرنامج Women's Boxing (من 18 سنة وطالع)."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Women's Boxing (Ages 18+) | Mohamed Reda Boxing Academy",
+        "ar": "Women's Boxing (من 18 سنة وطالع) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "Boxing and kickboxing for women 18+ in a women's group, beginners or returning. Annual plan 11,000 EGP with 2 months freeze.",
+        "ar": "بوكسينج وكيك بوكسينج للسيدات من 18 سنة في مجموعة سيدات، مبتدئات أو راجعات. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
+      }
+    }
+  },
+  {
+    "path": "private-training",
+    "name": "Private Boxing Training",
+    "ages": {
+      "en": "All ages · 1-to-1",
+      "ar": "لكل الأعمار · تدريب فردي"
+    },
+    "eyebrow": "Private Training",
+    "image": "/images/photos/training-focus.webp",
+    "imagePosition": "center 25%",
+    "imageAlt": {
+      "en": "One-to-one boxing training",
+      "ar": "تدريب ملاكمة فردي"
+    },
+    "hook": {
+      "en": "What would you like the coach’s time to be dedicated to you for?",
+      "ar": "إيه الحاجة اللي تحب يكون وقت الكابتن مخصّص ليك فيها؟"
+    },
+    "story": [
+      {
+        "en": "Maybe you want to start at your own pace before joining a group, or there’s a move you’re trying to master and you need someone to notice its details. Or you might be booking for your child because they’re more comfortable when the coach explains one-to-one. In **Private Boxing Training**, you choose the sport and the goal you want to work on.",
+        "ar": "يمكن نفسك تبدأ على مهلك قبل الانضمام لمجموعة، أو عندك حركة بتحاول تتقنها ومحتاج حد يلاحظ تفاصيلها. وممكن تكون بتحجز لطفلك لأنه بيرتاح أكتر لما الكابتن يشرح له بشكل فردي. في **Private Boxing Training**، إنت بتختار الرياضة والهدف اللي حابب تشتغل عليه."
+      },
+      {
+        "en": "In private boxing, you can dedicate time to footwork, punch accuracy or timing. In private kickboxing, you can focus on balance during kicks or coordination between hands and feet. The value of one-to-one training shows in the attempt itself: the coach watches your move, explains a specific correction, and follows you as you try it. And if you need to repeat a certain part, you can take your time with it.",
+        "ar": "في برايفت البوكسينج، تقدر تخصّص وقت لحركة القدمين أو دقّة اللكمات أو التوقيت. وفي برايفت الكيك بوكسينج، تقدر تركّز على التوازن أثناء الركلات أو التنسيق بين الإيدين والرجلين. قيمة التدريب الفردي بتبان وقت المحاولة نفسها. الكابتن يشوف حركتك، يشرح لك تعديل محدّد، ويتابعك وإنت بتجرّبه. ولو محتاج تكرّر جزء معيّن، تقدر تاخد وقتك فيه."
+      }
+    ],
+    "sports": {
+      "label": {
+        "en": "Choose your sport",
+        "ar": "اختار رياضتك"
+      },
+      "options": [
+        {
+          "en": "Private Boxing",
+          "ar": "برايفت بوكسينج"
+        },
+        {
+          "en": "Private Kickboxing",
+          "ar": "برايفت كيك بوكسينج"
+        }
+      ]
+    },
+    "ask": {
+      "eyebrow": {
+        "en": "Private packages",
+        "ar": "باقات التدريب الفردي"
+      },
+      "title": {
+        "en": "Ask about the private price with the package and number of sessions that suit you",
+        "ar": "اسأل على سعر البرايفت مع الباكدج وعدد الحصص المناسبين ليك"
+      },
+      "cta": {
+        "en": "See private training packages",
+        "ar": "اعرف باقات التدريب الفردي"
+      }
+    },
+    "whatsapp": {
+      "book": {
+        "en": "Hello, I'm interested in private training at the {branch} branch, and I want to train ({sport}). My goal is (…). Could I know the packages and times?",
+        "ar": "أهلًا، مهتم بتدريب برايفت في فرع {branch}، وعايز أتمرّن ({sport}). هدفي هو (…). ممكن أعرف الباقات والمواعيد؟"
+      },
+      "schedule": {
+        "en": "Hello, I'm interested in private training at the {branch} branch, and I want to train ({sport}). My goal is (…). Could I know the packages and times?",
+        "ar": "أهلًا، مهتم بتدريب برايفت في فرع {branch}، وعايز أتمرّن ({sport}). هدفي هو (…). ممكن أعرف الباقات والمواعيد؟"
+      },
+      "general": {
+        "en": "I'm interested in private boxing training.",
+        "ar": "مهتم بالتدريب البرايفت."
+      }
+    },
+    "seo": {
+      "title": {
+        "en": "Private Boxing Training (1-to-1) | Mohamed Reda Boxing Academy",
+        "ar": "Private Boxing Training (تدريب فردي) | أكاديمية محمد رضا للملاكمة"
+      },
+      "description": {
+        "en": "One-to-one private boxing and kickboxing with the academy’s coaches, for any age and level. Ask about private packages.",
+        "ar": "تدريب برايفت فردي بوكسينج وكيك بوكسينج مع كباتن الأكاديمية لأي سن ومستوى. اسأل عن باقات التدريب البرايفت."
       }
     }
   }

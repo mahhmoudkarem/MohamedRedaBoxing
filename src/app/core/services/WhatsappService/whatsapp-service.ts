@@ -20,6 +20,10 @@ export class WhatsappService {
 
   message(branch: Branch | null, topic: string | null = null): string {
     const ar = this.lang.isArabic();
+    // رسالة جاهزة كاملة فيها مكان للفرع (زي رسالة البرايفت): بتتبعت زي ما هي
+    if (topic?.includes('{branch}')) {
+      return topic.replace('{branch}', branch ? this.lang.l(branch.name) : '(…)');
+    }
     const lines = [ar ? 'السلام عليكم 👋' : `Hello ${SITE_CONFIG.name} 👋`];
     lines.push(
       topic ??

@@ -22,14 +22,19 @@ export interface QrProgram {
   ages: LocalizedText;
   eyebrow: string;
   image: string;
+  /** object-position لصورة الهيرو */
+  imagePosition?: string;
   imageAlt: LocalizedText;
-  /** أول جملة كبيرة (اللي بتشد ولي الأمر) */
+  /** أول جملة كبيرة (اللي بتشد الزائر) */
   hook: LocalizedText;
   /** فقرات القصة. **كلام** = Bold */
   story: LocalizedText[];
-  /** الجملة اللي بتتقال في الآخر (بتطلع مميزة) */
-  quote: LocalizedText;
-  offer: {
+  /** جملة مميزة في آخر القصة (اختياري) */
+  quote?: LocalizedText;
+  /** اختيار الرياضة (بوكسينج | كيك بوكسينج). اختيار الزائر بيتكتب في رسالة الواتساب مكان {sport} */
+  sports?: { label: LocalizedText; options: LocalizedText[] };
+  /** كارت العرض السنوي (للبرامج اللي ليها أسعار ثابتة) */
+  offer?: {
     eyebrow: LocalizedText;
     /** "للسنة كاملة" */
     period: LocalizedText;
@@ -37,14 +42,16 @@ export interface QrProgram {
     perSession: number;
     /** سطر التوفير. {saving} بيتبدل بالرقم المحسوب */
     saving: LocalizedText;
-    /** نص التجميد. {freeze} بيتبدل بمدة التجميد */
+    /** {freeze} بيتبدل بمدة التجميد */
     freezeTitle: LocalizedText;
     freezeText: LocalizedText;
     cta: LocalizedText;
   };
-  plans: ProgramPlan[];
-  scheduleCta: LocalizedText;
-  /** رسالة الواتساب لكل زرار */
+  plans?: ProgramPlan[];
+  scheduleCta?: LocalizedText;
+  /** للبرامج من غير أسعار ثابتة (البرايفت): "اسأل على السعر" */
+  ask?: { eyebrow: LocalizedText; title: LocalizedText; cta: LocalizedText };
+  /** رسايل الواتساب. {sport} = الرياضة المختارة، {branch} = الفرع (لو موجودة الرسالة بتتبعت زي ما هي) */
   whatsapp: { book: LocalizedText; schedule: LocalizedText; general: LocalizedText };
   seo: { title: LocalizedText; description: LocalizedText };
 }

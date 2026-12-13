@@ -3,8 +3,8 @@
   "hero": {
     "eyebrow": "About the Academy",
     "subtitle": {
-      "en": "About Boxing Academy",
-      "ar": "عن بوكسنج أكاديمي"
+      "en": "About MR Boxing Academy",
+      "ar": "عن MR Boxing Academy"
     },
     "title": {
       "en": "We Build Champions… and We Build People",
@@ -30,8 +30,8 @@
     },
     "paragraphs": [
       {
-        "en": "Since its founding in 2004, Boxing Academy has been driven by the vision of Olympic champion Captain Mohamed Reda Ali, whose experience in boxing spans more than 35 years, to pass on the expertise of world and Olympic championships to new generations.",
-        "ar": "منذ تأسيسها عام 2004، انطلقت Boxing Academy برؤية البطل الأولمبي كابتن محمد رضا علي، صاحب الخبرة الممتدة لأكثر من 35 عامًا في عالم الملاكمة، لنقل خبرات البطولات العالمية والأولمبية إلى الأجيال الجديدة."
+        "en": "Since its founding in 2004, MR Boxing Academy has been driven by the vision of Olympic champion Captain Mohamed Reda Ali, whose experience in boxing spans more than 35 years, to pass on the expertise of world and Olympic championships to new generations.",
+        "ar": "منذ تأسيسها عام 2004، انطلقت MR Boxing Academy برؤية البطل الأولمبي كابتن محمد رضا علي، صاحب الخبرة الممتدة لأكثر من 35 عامًا في عالم الملاكمة، لنقل خبرات البطولات العالمية والأولمبية إلى الأجيال الجديدة."
       },
       {
         "en": "We believe there is a champion inside every person, and our role is to help them discover their abilities, develop their skills and build their character, so they become more self-confident and better able to face life's challenges.",
@@ -615,8 +615,8 @@
       "ar": "لكل بطل بداية… وهنا تبدأ حكايتك."
     },
     "join": {
-      "en": "Join the Boxing Academy family",
-      "ar": "انضم إلى عائلة بوكسنج أكاديمي"
+      "en": "Join the MR Boxing Academy family",
+      "ar": "انضم إلى عائلة MR Boxing Academy"
     }
   },
   "branches": {

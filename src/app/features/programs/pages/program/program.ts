@@ -1,7 +1,7 @@
-import { Component, DestroyRef, computed, effect, inject } from '@angular/core';
+import { Component, DestroyRef, computed, effect, inject, signal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import { faCalendarCheck, faPause, faPiggyBank, faStar } from '@fortawesome/free-solid-svg-icons';
+import { faCalendarCheck, faCheck, faPause, faPiggyBank, faStar, faUserCheck } from '@fortawesome/free-solid-svg-icons';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { findProgram } from '../../../../core/data/programs.data';
 import { JoinService } from '../../../../core/services/JoinService/join-service';
@@ -38,12 +38,19 @@ export class Program {
   protected readonly faPiggyBank = faPiggyBank;
   protected readonly faStar = faStar;
   protected readonly faCalendarCheck = faCalendarCheck;
+  protected readonly faCheck = faCheck;
+  protected readonly faUserCheck = faUserCheck;
 
-  protected readonly best = computed(() => this.p().plans.find((x) => x.best) ?? this.p().plans.at(-1)!);
+  /** الرياضة المختارة (index في sports.options) */
+  protected readonly sport = signal(0);
+
+  protected readonly plans = computed(() => this.p().plans ?? []);
+  protected readonly best = computed(() => this.plans().find((x) => x.best) ?? this.plans().at(-1));
   /** التوفير = (سعر الشهر × عدد شهور الباقة) − سعر الباقة */
   protected readonly saving = computed(() => {
-    const monthly = this.p().plans.find((x) => x.months === 1);
-    return monthly ? monthly.price * this.best().months - this.best().price : 0;
+    const best = this.best();
+    const monthly = this.plans().find((x) => x.months === 1);
+    return best && monthly ? monthly.price * best.months - best.price : 0;
   });
 
   protected readonly story = computed(() => this.p().story.map((s) => this.parts(this.lang.l(s))));
@@ -68,11 +75,18 @@ export class Program {
   }
 
   protected book(): void {
-    this.join.open(this.lang.l(this.p().whatsapp.book));
+    this.join.open(this.msg(this.p().whatsapp.book));
   }
 
   protected schedule(): void {
-    this.join.open(this.lang.l(this.p().whatsapp.schedule));
+    this.join.open(this.msg(this.p().whatsapp.schedule));
+  }
+
+  /** الرسالة بلغة الزائر + الرياضة اللي اختارها */
+  private msg(t: { en: string; ar: string }): string {
+    const opts = this.p().sports?.options;
+    const sport = opts ? this.lang.l(opts[this.sport()]) : '';
+    return this.lang.l(t).replace('{sport}', sport);
   }
 
   private parts(t: string): Part[] {
