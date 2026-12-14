@@ -4,6 +4,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faCalendarCheck, faCheck, faPause, faPiggyBank, faStar, faUserCheck } from '@fortawesome/free-solid-svg-icons';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { findProgram } from '../../../../core/data/programs.data';
+import type { ProgramPlan } from '../../../../core/models/QrProgram';
 import { JoinService } from '../../../../core/services/JoinService/join-service';
 import { LanguageService } from '../../../../core/services/LanguageService/language-service';
 import { BranchesSection } from '../../../about/components/branches-section/branches-section';
@@ -80,6 +81,23 @@ export class Program {
 
   protected schedule(): void {
     this.join.open(this.msg(this.p().whatsapp.schedule));
+  }
+
+  /** النوت اللي تحت كل سعر */
+  protected readonly offerNote = computed(() =>
+    this.lang.isArabic() ? 'اسأل على العرض الحالي عبر الواتساب' : 'Ask about the current offer on WhatsApp',
+  );
+
+  /** واتساب: العرض الحالي على باقة معيّنة */
+  protected askOffer(plan: ProgramPlan): void {
+    const opts = this.p().sports?.options;
+    const sport = opts ? this.lang.l(opts[this.sport()]) : '';
+    const label = this.lang.l(plan.label);
+    const name = this.p().name;
+    const msg = this.lang.isArabic()
+      ? `حابب أعرف العرض الحالي على اشتراك ${label} في ${name}${sport ? ' · الرياضة: ' + sport : ''}.`
+      : `I'd like to know the current offer on the ${label} plan for ${name}${sport ? ' · Sport: ' + sport : ''}.`;
+    this.join.open(msg);
   }
 
   /** الرسالة بلغة الزائر + الرياضة اللي اختارها */
