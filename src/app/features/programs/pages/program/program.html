@@ -41,6 +41,19 @@
   </div>
 </section>
 
+<!-- 2.5 صور البرنامج -->
+@if (prog.gallery?.length) {
+  <section class="section gallery-sec">
+    <div class="container-x">
+      <div class="masonry">
+        @for (ph of prog.gallery; track ph.src) {
+          <img [src]="ph.src" [alt]="lang.l(ph.alt)" [width]="ph.w" [height]="ph.h" loading="lazy" decoding="async" />
+        }
+      </div>
+    </div>
+  </section>
+}
+
 <!-- 3 الأسعار: اختيار الرياضة + العرض السنوي في كارت فوق الجدول (أو "اسأل على السعر" للبرايفت) -->
 <section class="section gray" id="pricing">
   <div class="container-x narrow">

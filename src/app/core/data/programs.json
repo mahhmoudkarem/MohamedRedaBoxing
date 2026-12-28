@@ -7,10 +7,10 @@
       "ar": "من 5 لـ 7 سنين"
     },
     "eyebrow": "Kids Program",
-    "image": "/images/photos/kids-pads.webp",
+    "image": "/images/programs/little-champs/01.webp",
     "imageAlt": {
-      "en": "A young boxer training on the pads",
-      "ar": "بطل صغير بيتدرب على الميتس"
+      "en": "Little Champs training at MR Boxing Academy (1)",
+      "ar": "تمرين Little Champs في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "The first time your child puts on boxing gloves, what matters most to you is that they feel safe.",
@@ -133,7 +133,45 @@
         "ar": "أساسيات الملاكمة للأطفال من 5 لـ 7 سنين بشكل آمن وممتع مع كباتن صبورين. الاشتراك السنوي 11,000 جنيه (حوالي 76 جنيه للحصة) مع شهرين تجميد."
       }
     },
-    "imagePosition": "center 30%"
+    "imagePosition": "center 30%",
+    "gallery": [
+      {
+        "src": "/images/programs/little-champs/02.webp",
+        "alt": {
+          "en": "Little Champs training at MR Boxing Academy (2)",
+          "ar": "تمرين Little Champs في MR Boxing Academy (2)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/little-champs/03.webp",
+        "alt": {
+          "en": "Little Champs training at MR Boxing Academy (3)",
+          "ar": "تمرين Little Champs في MR Boxing Academy (3)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/little-champs/04.webp",
+        "alt": {
+          "en": "Little Champs training at MR Boxing Academy (4)",
+          "ar": "تمرين Little Champs في MR Boxing Academy (4)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/little-champs/05.webp",
+        "alt": {
+          "en": "Little Champs training at MR Boxing Academy (5)",
+          "ar": "تمرين Little Champs في MR Boxing Academy (5)"
+        },
+        "w": 933,
+        "h": 1400
+      }
+    ]
   },
   {
     "path": "boxing-cubs",
@@ -143,11 +181,11 @@
       "ar": "من 8 لـ 10 سنين"
     },
     "eyebrow": "Kids Program",
-    "image": "/images/photos/coaches-selfie.webp",
-    "imagePosition": "30% center",
+    "image": "/images/programs/boxing-cubs/01.webp",
+    "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "Young boxers with their coaches at the academy",
-      "ar": "أبطال صغيرين مع الكباتن في الأكاديمية"
+      "en": "Boxing Cubs training at MR Boxing Academy (1)",
+      "ar": "تمرين Boxing Cubs في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "When you ask your child “What did you learn today?” and they jump up to show you, you’ll know what makes them excited to go back to training.",
@@ -285,7 +323,90 @@
         "en": "Boxing and kickboxing for kids aged 8–10: small steps, clear progress, and group values. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج للأطفال من 8 لـ 10 سنين: خطوات صغيرة وتقدّم واضح وروح الفريق. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/boxing-cubs/02.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (2)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (2)"
+        },
+        "w": 900,
+        "h": 900
+      },
+      {
+        "src": "/images/programs/boxing-cubs/03.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (3)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (3)"
+        },
+        "w": 900,
+        "h": 900
+      },
+      {
+        "src": "/images/programs/boxing-cubs/04.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (4)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (4)"
+        },
+        "w": 900,
+        "h": 900
+      },
+      {
+        "src": "/images/programs/boxing-cubs/05.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (5)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (5)"
+        },
+        "w": 900,
+        "h": 900
+      },
+      {
+        "src": "/images/programs/boxing-cubs/06.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (6)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (6)"
+        },
+        "w": 1080,
+        "h": 1083
+      },
+      {
+        "src": "/images/programs/boxing-cubs/07.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (7)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (7)"
+        },
+        "w": 800,
+        "h": 1280
+      },
+      {
+        "src": "/images/programs/boxing-cubs/08.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (8)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (8)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/boxing-cubs/09.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (9)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (9)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/boxing-cubs/10.webp",
+        "alt": {
+          "en": "Boxing Cubs training at MR Boxing Academy (10)",
+          "ar": "تمرين Boxing Cubs في MR Boxing Academy (10)"
+        },
+        "w": 1400,
+        "h": 933
+      }
+    ]
   },
   {
     "path": "junior-boxing",
@@ -295,11 +416,11 @@
       "ar": "من 11 لـ 13 سنة"
     },
     "eyebrow": "Junior Program",
-    "image": "/images/photos/championship-2.webp",
-    "imagePosition": "center 25%",
+    "image": "/images/programs/junior-boxing/01.webp",
+    "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "Junior champions with Captain Mohamed Reda Ali",
-      "ar": "أبطال ناشئين مع كابتن محمد رضا علي"
+      "en": "Junior Boxing training at MR Boxing Academy (1)",
+      "ar": "تمرين Junior Boxing في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "At this age, it matters to your son or daughter when you ask “What would you like to learn?” and take their answer seriously.",
@@ -437,7 +558,171 @@
         "en": "Boxing and kickboxing for ages 11–13, from the basics, with clear progress in every session. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج من 11 لـ 13 سنة، من الأساسيات، مع تقدّم واضح في كل تمرين. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/junior-boxing/02.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (2)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (2)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/03.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (3)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (3)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/04.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (4)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (4)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/05.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (5)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (5)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/06.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (6)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (6)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/07.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (7)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (7)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/08.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (8)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (8)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/09.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (9)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (9)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/10.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (10)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (10)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/11.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (11)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (11)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/12.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (12)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (12)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/13.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (13)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (13)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/14.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (14)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (14)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/junior-boxing/15.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (15)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (15)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/junior-boxing/16.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (16)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (16)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/17.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (17)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (17)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/18.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (18)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (18)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/junior-boxing/19.webp",
+        "alt": {
+          "en": "Junior Boxing training at MR Boxing Academy (19)",
+          "ar": "تمرين Junior Boxing في MR Boxing Academy (19)"
+        },
+        "w": 1400,
+        "h": 933
+      }
+    ]
   },
   {
     "path": "teen-boxing",
@@ -447,11 +732,11 @@
       "ar": "من 14 لـ 17 سنة"
     },
     "eyebrow": "Teen Program",
-    "image": "/images/photos/teens-ring.webp",
+    "image": "/images/programs/teen-boxing/01.webp",
     "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "A teen boxer at the corner of the ring",
-      "ar": "لاعب ناشئ في ركن الحلبة"
+      "en": "Teen Boxing training at MR Boxing Academy (1)",
+      "ar": "تمرين Teen Boxing في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "If you’re going to set aside time in your week for training alongside your studies, which skill would you love to master?",
@@ -589,7 +874,90 @@
         "en": "Boxing and kickboxing for teens aged 14–17: accuracy, timing, footwork and a path to competition. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج للشباب من 14 لـ 17 سنة: دقة وتوقيت وحركة قدمين وطريق للمنافسة. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/teen-boxing/02.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (2)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (2)"
+        },
+        "w": 907,
+        "h": 1360
+      },
+      {
+        "src": "/images/programs/teen-boxing/03.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (3)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (3)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-boxing/04.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (4)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (4)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-boxing/05.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (5)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (5)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-boxing/06.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (6)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (6)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-boxing/07.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (7)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (7)"
+        },
+        "w": 589,
+        "h": 1280
+      },
+      {
+        "src": "/images/programs/teen-boxing/08.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (8)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (8)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-boxing/09.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (9)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (9)"
+        },
+        "w": 907,
+        "h": 1360
+      },
+      {
+        "src": "/images/programs/teen-boxing/10.webp",
+        "alt": {
+          "en": "Teen Boxing training at MR Boxing Academy (10)",
+          "ar": "تمرين Teen Boxing في MR Boxing Academy (10)"
+        },
+        "w": 907,
+        "h": 1360
+      }
+    ]
   },
   {
     "path": "adult-boxing",
@@ -599,11 +967,11 @@
       "ar": "من 18 لـ 34 سنة"
     },
     "eyebrow": "Adults Program",
-    "image": "/images/photos/teens-focus.webp",
+    "image": "/images/programs/adult-boxing/01.webp",
     "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "A focused athlete at the heavy bag",
-      "ar": "لاعب مركّز عند كيس الملاكمة"
+      "en": "Adult Boxing training at MR Boxing Academy (1)",
+      "ar": "تمرين Adult Boxing في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "After a day of work or university, which workout will you actually look forward to?",
@@ -741,7 +1109,90 @@
         "en": "Boxing and kickboxing for adults aged 18–34, beginners or returning, with a clear goal. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج للكبار من 18 لـ 34 سنة، مبتدئين أو راجعين، بهدف واضح. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/adult-boxing/02.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (2)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (2)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/03.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (3)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (3)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/04.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (4)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (4)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/05.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (5)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (5)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/06.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (6)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (6)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/adult-boxing/07.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (7)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (7)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/adult-boxing/08.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (8)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (8)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/09.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (9)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (9)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/adult-boxing/10.webp",
+        "alt": {
+          "en": "Adult Boxing training at MR Boxing Academy (10)",
+          "ar": "تمرين Adult Boxing في MR Boxing Academy (10)"
+        },
+        "w": 1400,
+        "h": 933
+      }
+    ]
   },
   {
     "path": "masters-boxing",
@@ -1055,11 +1506,11 @@
       "ar": "من 14 لـ 18 سنة"
     },
     "eyebrow": "Girls Program",
-    "image": "/images/photos/girls-team.webp",
-    "imagePosition": "center 35%",
+    "image": "/images/programs/teen-girls-boxing/01.webp",
+    "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "The academy's girls training team",
-      "ar": "فريق البنات في الأكاديمية"
+      "en": "Teen Girls' Boxing training at MR Boxing Academy (1)",
+      "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "This is your sport. What are you most excited to learn the moment you put on the gloves?",
@@ -1197,7 +1648,126 @@
         "en": "Boxing and kickboxing for girls aged 14–18, training among girls your age. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج للبنات من 14 لـ 18 سنة وسط بنات من نفس المرحلة. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/teen-girls-boxing/02.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (2)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (2)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/03.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (3)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (3)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/04.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (4)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (4)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/05.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (5)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (5)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/06.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (6)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (6)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/07.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (7)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (7)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/08.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (8)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (8)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/09.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (9)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (9)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/10.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (10)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (10)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/11.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (11)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (11)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/12.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (12)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (12)"
+        },
+        "w": 933,
+        "h": 1400
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/13.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (13)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (13)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/teen-girls-boxing/14.webp",
+        "alt": {
+          "en": "Teen Girls' Boxing training at MR Boxing Academy (14)",
+          "ar": "تمرين Teen Girls' Boxing في MR Boxing Academy (14)"
+        },
+        "w": 933,
+        "h": 1400
+      }
+    ]
   },
   {
     "path": "womens-boxing",
@@ -1207,11 +1777,11 @@
       "ar": "من 18 سنة وطالع"
     },
     "eyebrow": "Women's Program",
-    "image": "/images/photos/girls-team.webp",
-    "imagePosition": "center 20%",
+    "image": "/images/programs/womens-boxing/01.webp",
+    "imagePosition": "center 30%",
     "imageAlt": {
-      "en": "Women's boxing group at the academy",
-      "ar": "مجموعة السيدات في الأكاديمية"
+      "en": "Women's Boxing training at MR Boxing Academy (1)",
+      "ar": "تمرين Women's Boxing في MR Boxing Academy (1)"
     },
     "hook": {
       "en": "If you’re going to set aside time for yourself during the week, choose a workout you truly love.",
@@ -1349,7 +1919,36 @@
         "en": "Boxing and kickboxing for women 18+ in a women's group, beginners or returning. Annual plan 11,000 EGP with 2 months freeze.",
         "ar": "بوكسينج وكيك بوكسينج للسيدات من 18 سنة في مجموعة سيدات، مبتدئات أو راجعات. الاشتراك السنوي 11,000 جنيه مع شهرين تجميد."
       }
-    }
+    },
+    "gallery": [
+      {
+        "src": "/images/programs/womens-boxing/02.webp",
+        "alt": {
+          "en": "Women's Boxing training at MR Boxing Academy (2)",
+          "ar": "تمرين Women's Boxing في MR Boxing Academy (2)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/womens-boxing/03.webp",
+        "alt": {
+          "en": "Women's Boxing training at MR Boxing Academy (3)",
+          "ar": "تمرين Women's Boxing في MR Boxing Academy (3)"
+        },
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/images/programs/womens-boxing/04.webp",
+        "alt": {
+          "en": "Women's Boxing training at MR Boxing Academy (4)",
+          "ar": "تمرين Women's Boxing في MR Boxing Academy (4)"
+        },
+        "w": 933,
+        "h": 1400
+      }
+    ]
   },
   {
     "path": "private-training",

@@ -25,6 +25,8 @@ export interface QrProgram {
   /** object-position لصورة الهيرو */
   imagePosition?: string;
   imageAlt: LocalizedText;
+  /** صور البرنامج (جاليري تحت القصة). w/h = أبعاد الصورة عشان الصفحة ماتتنططش وهي بتحمّل */
+  gallery?: { src: string; alt: LocalizedText; w: number; h: number }[];
   /** أول جملة كبيرة (اللي بتشد الزائر) */
   hook: LocalizedText;
   /** فقرات القصة. **كلام** = Bold */

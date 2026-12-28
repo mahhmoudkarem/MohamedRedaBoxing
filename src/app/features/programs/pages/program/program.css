@@ -353,3 +353,28 @@
   text-align: end;
   cursor: pointer;
 }
+
+/* ===== Gallery ===== */
+.gallery-sec {
+  padding-top: 0;
+}
+/* masonry: كل صورة بمقاسها الكامل من غير قص (بوسترات + طولي + عرضي) */
+.masonry {
+  columns: 2;
+  column-gap: 10px;
+}
+@media (min-width: 900px) {
+  .masonry {
+    columns: 3;
+    column-gap: 14px;
+  }
+}
+.masonry img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 14px;
+  break-inside: avoid;
+  background: #eee;
+}
