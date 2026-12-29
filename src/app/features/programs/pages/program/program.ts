@@ -4,6 +4,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faCalendarCheck, faCheck, faPause, faPiggyBank, faStar, faUserCheck } from '@fortawesome/free-solid-svg-icons';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { findProgram } from '../../../../core/data/programs.data';
+import { MsgKind, programMessage } from '../../../../core/utils/program-message';
 import { JoinService } from '../../../../core/services/JoinService/join-service';
 import { LanguageService } from '../../../../core/services/LanguageService/language-service';
 import { BranchesSection } from '../../../about/components/branches-section/branches-section';
@@ -99,36 +100,8 @@ export class Program {
     return opts ? this.lang.l(opts[this.sport()]) : '';
   }
 
-  /**
-   * رسالة واتساب كاملة فيها كل التفاصيل اللي السيلز محتاجها:
-   * البرنامج + السن + الرياضة + الفرع، والسؤال عن الأسعار والعروض من الفرع نفسه ({branch} بيتملي لما الزائر يختار الفرع).
-   */
-  private compose(kind: 'book' | 'schedule' | 'offer' | 'general'): string {
-    const ar = this.lang.isArabic();
-    const p = this.p();
-    const sport = this.sportName();
-    const intro = {
-      book: ar ? 'حابب أحجز اشتراك' : "I'd like to book a membership",
-      schedule: ar ? 'حابب أعرف المواعيد والأسعار' : "I'd like to know the schedule and prices",
-      offer: ar ? 'حابب أعرف العروض الحالية' : "I'd like to know the current offers",
-      general: ar ? 'حابب أعرف تفاصيل البرنامج' : "I'd like to know more about the program",
-    }[kind];
-    const lines = [
-      ar ? 'السلام عليكم' : 'Hello',
-      ar ? `${intro} في أكاديمية محمد رضا للملاكمة.` : `${intro} at MR Boxing Academy.`,
-      '',
-      (ar ? 'البرنامج: ' : 'Program: ') + p.name,
-      (ar ? 'السن: ' : 'Age group: ') + this.lang.l(p.ages),
-    ];
-    if (sport) lines.push((ar ? 'الرياضة: ' : 'Sport: ') + sport);
-    lines.push(
-      (ar ? 'الفرع: ' : 'Branch: ') + '{branch}',
-      '',
-      ar
-        ? 'ممكن تبلغوني بالأسعار والعروض المتاحة حاليًا ومواعيد التمرين في الفرع ده؟ شكرًا'
-        : 'Could you tell me the current prices, offers and training times at this branch? Thank you.',
-    );
-    return lines.join('\n');
+  private compose(kind: MsgKind): string {
+    return programMessage(this.p(), this.lang.isArabic(), this.sportName(), kind);
   }
 
   private parts(t: string): Part[] {

@@ -7,9 +7,40 @@
       <fa-icon [icon]="faXmark" />
     </button>
 
-    <p class="kicker" dir="ltr">Join Boxing Academy</p>
+    <p class="kicker" dir="ltr">Join MR Boxing Academy</p>
     <h2 id="join-title" class="title">{{ lang.l(ui.sheetTitle) }}</h2>
     <p class="sub">{{ lang.l(ui.sheetSub) }}</p>
+
+    @if (needsProgram()) {
+      <label class="pick">
+        <span class="pick-label">{{ lang.isArabic() ? 'البرنامج والسن' : 'Program & age group' }}</span>
+        <select class="pick-select" [value]="programPath()" (change)="pickProgram($any($event.target).value)">
+          <option value="">{{ lang.isArabic() ? 'اختار البرنامج' : 'Choose a program' }}</option>
+          @for (p of programs; track p.path) {
+            <option [value]="p.path">{{ p.name }} · {{ lang.l(p.ages) }}</option>
+          }
+        </select>
+      </label>
+      @if (program()?.sports; as sp) {
+        <div class="pick">
+          <span class="pick-label">{{ lang.l(sp.label) }}</span>
+          <div class="seg" role="radiogroup" [attr.aria-label]="lang.l(sp.label)">
+            @for (o of sp.options; track $index) {
+              <button
+                type="button"
+                role="radio"
+                [attr.aria-checked]="sport() === $index"
+                [class.on]="sport() === $index"
+                (click)="sport.set($index)"
+              >
+                {{ lang.l(o) }}
+              </button>
+            }
+          </div>
+        </div>
+      }
+      <p class="pick-label">{{ lang.l(ui.branch) }}</p>
+    }
 
     <ul class="branches" role="radiogroup" [attr.aria-label]="lang.l(ui.branch)">
       @for (b of branches; track b.id) {
@@ -42,7 +73,11 @@
         rel="noopener noreferrer"
       >
         <fa-icon [icon]="faWhatsapp" />
-        {{ lang.l(selected() ? ui.sendWhatsapp : ui.chooseBranchFirst) }}
+        @if (needsProgram() && !program()) {
+          {{ lang.isArabic() ? 'اختار البرنامج الأول' : 'Choose a program first' }}
+        } @else {
+          {{ lang.l(selected() ? ui.sendWhatsapp : ui.chooseBranchFirst) }}
+        }
       </a>
       @if (selected(); as b) {
         <a class="btn btn-ink btn-block" [href]="'tel:' + b.phones[0]">

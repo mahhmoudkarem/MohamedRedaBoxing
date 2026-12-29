@@ -10,6 +10,8 @@ import { JoinService } from '../../../core/services/JoinService/join-service';
 import { WhatsappService } from '../../../core/services/WhatsappService/whatsapp-service';
 import { LanguageService } from '../../../core/services/LanguageService/language-service';
 import { UI } from '../../../core/data/ui.data';
+import { QR_PROGRAMS } from '../../../core/data/programs.data';
+import { programMessage } from '../../../core/utils/program-message';
 
 
 const LAST_BRANCH_KEY = 'mrba-branch';
@@ -40,10 +42,29 @@ export class JoinSheet {
   protected readonly faCheck = faCheck;
   protected readonly faWhatsapp = faWhatsapp;
 
-  protected readonly canSend = computed(() => !!this.selected() || this.hasGeneralNumber);
-  protected readonly waLink = computed(() =>
-    this.whatsapp.link(this.selected(), this.join.topic()),
+  // لما الشيت يتفتح من صفحة مش تبع برنامج (About): الزائر يختار البرنامج والرياضة عشان الرسالة تطلع كاملة
+  protected readonly programs = QR_PROGRAMS;
+  protected readonly needsProgram = computed(() => !this.join.topic());
+  protected readonly programPath = signal('');
+  protected readonly sport = signal(0);
+  protected readonly program = computed(() => this.programs.find((p) => p.path === this.programPath()));
+
+  protected readonly canSend = computed(
+    () => (!!this.selected() || this.hasGeneralNumber) && (!this.needsProgram() || !!this.program()),
   );
+  protected readonly waLink = computed(() => {
+    const p = this.program();
+    const opts = p?.sports?.options;
+    const topic =
+      this.join.topic() ??
+      (p ? programMessage(p, this.lang.isArabic(), opts ? this.lang.l(opts[this.sport()]) : '', 'general') : null);
+    return this.whatsapp.link(this.selected(), topic);
+  });
+
+  protected pickProgram(path: string): void {
+    this.programPath.set(path);
+    this.sport.set(0);
+  }
 
   constructor() {
     effect(() => {
