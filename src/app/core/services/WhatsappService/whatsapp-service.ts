@@ -24,7 +24,7 @@ export class WhatsappService {
     if (topic?.includes('{branch}')) {
       return topic.replace('{branch}', branch ? this.lang.l(branch.name) : '(…)');
     }
-    const lines = [ar ? 'السلام عليكم 👋' : `Hello ${SITE_CONFIG.name} 👋`];
+    const lines = [ar ? 'السلام عليكم' : `Hello ${SITE_CONFIG.name}`];
     lines.push(
       topic ??
         (ar

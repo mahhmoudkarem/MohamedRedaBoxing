@@ -4,7 +4,6 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faCalendarCheck, faCheck, faPause, faPiggyBank, faStar, faUserCheck } from '@fortawesome/free-solid-svg-icons';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { findProgram } from '../../../../core/data/programs.data';
-import type { ProgramPlan } from '../../../../core/models/QrProgram';
 import { JoinService } from '../../../../core/services/JoinService/join-service';
 import { LanguageService } from '../../../../core/services/LanguageService/language-service';
 import { BranchesSection } from '../../../about/components/branches-section/branches-section';
@@ -57,8 +56,8 @@ export class Program {
   protected readonly story = computed(() => this.p().story.map((s) => this.parts(this.lang.l(s))));
 
   constructor() {
-    // زرار الواتساب الثابت تحت يبعت رسالة البرنامج ده
-    effect(() => this.join.defaultTopic.set(this.lang.l(this.p().whatsapp.general)));
+    // زرار الواتساب الثابت (فوق وتحت) يبعت رسالة البرنامج ده بالرياضة المختارة
+    effect(() => this.join.defaultTopic.set(this.compose('general')));
     inject(DestroyRef).onDestroy(() => this.join.defaultTopic.set(null));
   }
 
@@ -76,11 +75,13 @@ export class Program {
   }
 
   protected book(): void {
-    this.join.open(this.msg(this.p().whatsapp.book));
+    // البرايفت ليه رسالة جاهزة من العميل
+    const tpl = this.p().whatsapp?.book;
+    this.join.open(tpl ? this.lang.l(tpl).replace('{sport}', this.sportName()) : this.compose('book'));
   }
 
   protected schedule(): void {
-    this.join.open(this.msg(this.p().whatsapp.schedule));
+    this.join.open(this.compose('schedule'));
   }
 
   /** النوت اللي تحت كل سعر */
@@ -89,22 +90,45 @@ export class Program {
   );
 
   /** واتساب: العرض الحالي على باقة معيّنة */
-  protected askOffer(plan: ProgramPlan): void {
-    const opts = this.p().sports?.options;
-    const sport = opts ? this.lang.l(opts[this.sport()]) : '';
-    const label = this.lang.l(plan.label);
-    const name = this.p().name;
-    const msg = this.lang.isArabic()
-      ? `حابب أعرف العرض الحالي على اشتراك ${label} في ${name}${sport ? ' · الرياضة: ' + sport : ''}.`
-      : `I'd like to know the current offer on the ${label} plan for ${name}${sport ? ' · Sport: ' + sport : ''}.`;
-    this.join.open(msg);
+  protected askOffer(): void {
+    this.join.open(this.compose('offer'));
   }
 
-  /** الرسالة بلغة الزائر + الرياضة اللي اختارها */
-  private msg(t: { en: string; ar: string }): string {
+  private sportName(): string {
     const opts = this.p().sports?.options;
-    const sport = opts ? this.lang.l(opts[this.sport()]) : '';
-    return this.lang.l(t).replace('{sport}', sport);
+    return opts ? this.lang.l(opts[this.sport()]) : '';
+  }
+
+  /**
+   * رسالة واتساب كاملة فيها كل التفاصيل اللي السيلز محتاجها:
+   * البرنامج + السن + الرياضة + الفرع، والسؤال عن الأسعار والعروض من الفرع نفسه ({branch} بيتملي لما الزائر يختار الفرع).
+   */
+  private compose(kind: 'book' | 'schedule' | 'offer' | 'general'): string {
+    const ar = this.lang.isArabic();
+    const p = this.p();
+    const sport = this.sportName();
+    const intro = {
+      book: ar ? 'حابب أحجز اشتراك' : "I'd like to book a membership",
+      schedule: ar ? 'حابب أعرف المواعيد والأسعار' : "I'd like to know the schedule and prices",
+      offer: ar ? 'حابب أعرف العروض الحالية' : "I'd like to know the current offers",
+      general: ar ? 'حابب أعرف تفاصيل البرنامج' : "I'd like to know more about the program",
+    }[kind];
+    const lines = [
+      ar ? 'السلام عليكم' : 'Hello',
+      ar ? `${intro} في أكاديمية محمد رضا للملاكمة.` : `${intro} at MR Boxing Academy.`,
+      '',
+      (ar ? 'البرنامج: ' : 'Program: ') + p.name,
+      (ar ? 'السن: ' : 'Age group: ') + this.lang.l(p.ages),
+    ];
+    if (sport) lines.push((ar ? 'الرياضة: ' : 'Sport: ') + sport);
+    lines.push(
+      (ar ? 'الفرع: ' : 'Branch: ') + '{branch}',
+      '',
+      ar
+        ? 'ممكن تبلغوني بالأسعار والعروض المتاحة حاليًا ومواعيد التمرين في الفرع ده؟ شكرًا'
+        : 'Could you tell me the current prices, offers and training times at this branch? Thank you.',
+    );
+    return lines.join('\n');
   }
 
   private parts(t: string): Part[] {

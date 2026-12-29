@@ -109,20 +109,6 @@
       "en": "Find the schedule at your nearest branch",
       "ar": "اعرف مواعيد أقرب فرع"
     },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book the annual Little Champs plan (ages 5–7) for my child.",
-        "ar": "حابب أحجز الاشتراك السنوي لطفلي في برنامج Little Champs (من 5 لـ 7 سنين)."
-      },
-      "schedule": {
-        "en": "I'd like to know the Little Champs (ages 5–7) class schedule at this branch.",
-        "ar": "حابب أعرف مواعيد برنامج Little Champs (من 5 لـ 7 سنين) في الفرع ده."
-      },
-      "general": {
-        "en": "I'm interested in the Little Champs program (ages 5–7).",
-        "ar": "مهتم ببرنامج Little Champs للأطفال (من 5 لـ 7 سنين)."
-      }
-    },
     "seo": {
       "title": {
         "en": "Little Champs (Ages 5–7) | Kids Boxing | Mohamed Reda Boxing Academy",
@@ -299,20 +285,6 @@
     "scheduleCta": {
       "en": "Ask about Boxing Cubs prices & schedule",
       "ar": "اعرف سعر ومواعيد Boxing Cubs"
-    },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Boxing Cubs (Ages 8–10) · Sport: {sport}.",
-        "ar": "حابب أحجز في Boxing Cubs (من 8 لـ 10 سنين) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Boxing Cubs (Ages 8–10) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Boxing Cubs (من 8 لـ 10 سنين) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Boxing Cubs (Ages 8–10).",
-        "ar": "مهتم ببرنامج Boxing Cubs (من 8 لـ 10 سنين)."
-      }
     },
     "seo": {
       "title": {
@@ -534,20 +506,6 @@
     "scheduleCta": {
       "en": "Ask about the right group for age & level",
       "ar": "اسأل عن المجموعة المناسبة للسن والمستوى"
-    },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Junior Boxing (Ages 11–13) · Sport: {sport}.",
-        "ar": "حابب أحجز في Junior Boxing (من 11 لـ 13 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Junior Boxing (Ages 11–13) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Junior Boxing (من 11 لـ 13 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Junior Boxing (Ages 11–13).",
-        "ar": "مهتم ببرنامج Junior Boxing (من 11 لـ 13 سنة)."
-      }
     },
     "seo": {
       "title": {
@@ -851,20 +809,6 @@
       "en": "Ask about Teen Boxing membership",
       "ar": "اعرف تفاصيل اشتراك Teen Boxing"
     },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Teen Boxing (Ages 14–17) · Sport: {sport}.",
-        "ar": "حابب أحجز في Teen Boxing (من 14 لـ 17 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Teen Boxing (Ages 14–17) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Teen Boxing (من 14 لـ 17 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Teen Boxing (Ages 14–17).",
-        "ar": "مهتم ببرنامج Teen Boxing (من 14 لـ 17 سنة)."
-      }
-    },
     "seo": {
       "title": {
         "en": "Teen Boxing (Ages 14–17) | Mohamed Reda Boxing Academy",
@@ -1085,20 +1029,6 @@
     "scheduleCta": {
       "en": "Ask about prices & available times",
       "ar": "اعرف سعر الاشتراك والمواعيد المتاحة"
-    },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Adult Boxing (Ages 18–34) · Sport: {sport}.",
-        "ar": "حابب أحجز في Adult Boxing (من 18 لـ 34 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Adult Boxing (Ages 18–34) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Adult Boxing (من 18 لـ 34 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Adult Boxing (Ages 18–34).",
-        "ar": "مهتم ببرنامج Adult Boxing (من 18 لـ 34 سنة)."
-      }
     },
     "seo": {
       "title": {
@@ -1321,20 +1251,6 @@
       "en": "Talk to us about the best start for you",
       "ar": "اتكلّم معانا عن أنسب بداية ليك"
     },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Masters Boxing (Ages 35–55) · Sport: {sport}.",
-        "ar": "حابب أحجز في Masters Boxing (من 35 لـ 55 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Masters Boxing (Ages 35–55) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Masters Boxing (من 35 لـ 55 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Masters Boxing (Ages 35–55).",
-        "ar": "مهتم ببرنامج Masters Boxing (من 35 لـ 55 سنة)."
-      }
-    },
     "seo": {
       "title": {
         "en": "Masters Boxing (Ages 35–55) | Mohamed Reda Boxing Academy",
@@ -1473,20 +1389,6 @@
       "en": "Ask about the first session & price",
       "ar": "اسألوا عن أول تمرين وسعر الاشتراك"
     },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Junior Girls' Boxing (Ages 10–13) · Sport: {sport}.",
-        "ar": "حابب أحجز في Junior Girls' Boxing (من 10 لـ 13 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Junior Girls' Boxing (Ages 10–13) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Junior Girls' Boxing (من 10 لـ 13 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Junior Girls' Boxing (Ages 10–13).",
-        "ar": "مهتم ببرنامج Junior Girls' Boxing (من 10 لـ 13 سنة)."
-      }
-    },
     "seo": {
       "title": {
         "en": "Junior Girls' Boxing (Ages 10–13) | Mohamed Reda Boxing Academy",
@@ -1624,20 +1526,6 @@
     "scheduleCta": {
       "en": "Ask about times & membership",
       "ar": "اسألي عن المواعيد والاشتراك"
-    },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Teen Girls' Boxing (Ages 14–18) · Sport: {sport}.",
-        "ar": "حابب أحجز في Teen Girls' Boxing (من 14 لـ 18 سنة) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Teen Girls' Boxing (Ages 14–18) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Teen Girls' Boxing (من 14 لـ 18 سنة) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Teen Girls' Boxing (Ages 14–18).",
-        "ar": "مهتم ببرنامج Teen Girls' Boxing (من 14 لـ 18 سنة)."
-      }
     },
     "seo": {
       "title": {
@@ -1896,20 +1784,6 @@
       "en": "Ask about price & times of the nearest group",
       "ar": "اعرفي سعر ومواعيد أقرب مجموعة"
     },
-    "whatsapp": {
-      "book": {
-        "en": "I'd like to book Women's Boxing (Ages 18+) · Sport: {sport}.",
-        "ar": "حابب أحجز في Women's Boxing (من 18 سنة وطالع) · الرياضة: {sport}."
-      },
-      "schedule": {
-        "en": "I'd like to know the price and schedule of Women's Boxing (Ages 18+) · Sport: {sport}.",
-        "ar": "حابب أعرف سعر ومواعيد Women's Boxing (من 18 سنة وطالع) · الرياضة: {sport}."
-      },
-      "general": {
-        "en": "I'm interested in Women's Boxing (Ages 18+).",
-        "ar": "مهتم ببرنامج Women's Boxing (من 18 سنة وطالع)."
-      }
-    },
     "seo": {
       "title": {
         "en": "Women's Boxing (Ages 18+) | Mohamed Reda Boxing Academy",
@@ -2012,14 +1886,6 @@
       "book": {
         "en": "Hello, I'm interested in private training at the {branch} branch, and I want to train ({sport}). My goal is (…). Could I know the packages and times?",
         "ar": "أهلًا، مهتم بتدريب برايفت في فرع {branch}، وعايز أتمرّن ({sport}). هدفي هو (…). ممكن أعرف الباقات والمواعيد؟"
-      },
-      "schedule": {
-        "en": "Hello, I'm interested in private training at the {branch} branch, and I want to train ({sport}). My goal is (…). Could I know the packages and times?",
-        "ar": "أهلًا، مهتم بتدريب برايفت في فرع {branch}، وعايز أتمرّن ({sport}). هدفي هو (…). ممكن أعرف الباقات والمواعيد؟"
-      },
-      "general": {
-        "en": "I'm interested in private boxing training.",
-        "ar": "مهتم بالتدريب البرايفت."
       }
     },
     "seo": {

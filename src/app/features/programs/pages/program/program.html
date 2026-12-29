@@ -88,7 +88,7 @@
         <p class="per-session">
           {{ lang.isArabic() ? 'حوالي ' + money(prog.offer.perSession) + ' للحصة' : 'About ' + money(prog.offer.perSession) + ' per session' }}
         </p>
-        <button type="button" class="offer-note" (click)="askOffer(b)">
+        <button type="button" class="offer-note" (click)="askOffer()">
           <fa-icon [icon]="faWhatsapp" /> {{ offerNote() }}
         </button>
 
@@ -136,7 +136,7 @@
                 </td>
                 <td class="num">
                   {{ money(plan.price) }}
-                  <button type="button" class="row-note" (click)="askOffer(plan)">{{ offerNote() }}</button>
+                  <button type="button" class="row-note" (click)="askOffer()">{{ offerNote() }}</button>
                 </td>
                 <td>{{ plan.freeze ? lang.l(plan.freeze) : '—' }}</td>
               </tr>

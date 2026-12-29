@@ -53,7 +53,7 @@ export interface QrProgram {
   scheduleCta?: LocalizedText;
   /** للبرامج من غير أسعار ثابتة (البرايفت): "اسأل على السعر" */
   ask?: { eyebrow: LocalizedText; title: LocalizedText; cta: LocalizedText };
-  /** رسايل الواتساب. {sport} = الرياضة المختارة، {branch} = الفرع (لو موجودة الرسالة بتتبعت زي ما هي) */
-  whatsapp: { book: LocalizedText; schedule: LocalizedText; general: LocalizedText };
+  /** رسالة واتساب جاهزة من العميل (البرايفت). {sport} = الرياضة، {branch} = الفرع. باقي البرامج الرسالة بتتعمل أوتوماتيك */
+  whatsapp?: { book: LocalizedText };
   seo: { title: LocalizedText; description: LocalizedText };
 }
